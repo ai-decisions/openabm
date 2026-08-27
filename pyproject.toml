@@ -1,0 +1,70 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openabm"
+version = "0.1.0"
+description = "Adversarial agent-based simulation of financial-crime behaviour on real blockchain state: validator-gated simulator, PPO-trained laundering archetypes, structural fingerprints, replay/calibration/walk-forward evaluation against a public ground-truth registry."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+authors = [{ name = "AI DECISIONS", email = "opensource@aidecisions.ai" }]
+keywords = [
+    "agent-based-model",
+    "financial-crime",
+    "blockchain",
+    "reinforcement-learning",
+    "simulation",
+    "aml",
+    "red-team",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "numpy>=1.26",
+    "torch>=2.2",
+    "structlog>=24",
+    "networkx>=3.2",
+]
+
+[project.optional-dependencies]
+warehouse = ["boto3>=1.34", "pyarrow>=15"]
+dev = ["pytest>=8", "ruff>=0.4", "pyarrow>=15"]
+
+[project.urls]
+Homepage = "https://github.com/ai-decisions/openabm"
+Issues = "https://github.com/ai-decisions/openabm/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+openabm = ["data/*.json"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = [
+    "E501",
+    # UP017 rewrites datetime.timezone.utc -> datetime.UTC, a 3.11-only alias.
+    # The framework is run on managed GPU images that still ship 3.10, and
+    # tests/test_fingerprint.py guards against that alias — an autofix here
+    # would silently break those runtimes.
+    "UP017",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

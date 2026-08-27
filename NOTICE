@@ -1,0 +1,40 @@
+openabm
+Copyright 2026 AI DECISIONS (aidecisions.ai)
+
+This product includes software developed at AI DECISIONS
+(https://aidecisions.ai/).
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this software except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+---
+
+Data-source attributions and terms:
+
+- The ground-truth event registry shipped in `src/openabm/data/ground_truth_events_v2.json`
+  is compiled from public sources; every event carries its own source URLs
+  (e.g. treasury.gov / OFAC press releases, fincen.gov findings, justice.gov
+  and state DA indictments, europol.europa.eu / EU Commission designations,
+  gov.uk / OFSI actions, rekt.news post-mortems, and vendor incident pages
+  such as Chainalysis / Elliptic / TRM Labs public blogs). It records public
+  facts about documented incidents; vendor blog pages are cited only as the
+  public reporting URL for a fact, not redistributed. 83 of the 253 events
+  are bulk OFAC SDN address designations whose only source is the canonical
+  public SDN list and whose `date` field is a sentinel (2020-01-01) rather
+  than the real designation date.
+- OFAC SDN data (sanctionslistservice.ofac.treas.gov), fetched at run time
+  by `openabm.ofac_sdn`, is U.S. government public information.
+- Public contract addresses in `openabm.catalogue` (DEX routers, bridge
+  escrows, sanctioned mixers) are on-chain public data with OFAC/vendor
+  provenance noted inline.
+
+This repository ships NO warehouse data, NO assembled label store, and NO
+trained model weights (see README "Boundary"). The world-state tools read
+a warehouse you configure; the label loader reads a file you supply or a
+live OFAC parse; the detector coupling is injected by the user.
+
+Outputs derived from CC-BY-NC sources (e.g. OpenSanctions) or BSL-licensed
+sources (e.g. Dune Spellbook) must not be added to this repository.

@@ -1,0 +1,4225 @@
+{
+ "version": 2,
+ "n_events": 253,
+ "events": [
+  {
+   "name": "Ronin Bridge Exploit",
+   "date": "2022-03-23",
+   "category": "bridge_exploit",
+   "impact_usd": 625000000,
+   "on_chain_addresses": [
+    "0x098b716b8aaf21512996dc57eb0615e2383e2f96"
+   ],
+   "source_urls": [
+    "https://rekt.news/ronin-rekt/",
+    "https://home.treasury.gov/news/press-releases/jy0731"
+   ],
+   "chain": "ethereum",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "ofac",
+   "description": "Lazarus Group compromised 5/9 validator keys via social engineering; drained 173.6K ETH + 25.5M USDC."
+  },
+  {
+   "name": "Nomad Bridge Drain",
+   "date": "2022-08-01",
+   "category": "bridge_exploit",
+   "impact_usd": 190000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/nomad-rekt/",
+    "https://www.halborn.com/blog/post/explained-the-nomad-hack-august-2022"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "global",
+   "description": "Faulty init let any replay of a proven message pass; crowd drained the bridge."
+  },
+  {
+   "name": "Tornado Cash OFAC Designation",
+   "date": "2022-08-08",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy0916"
+   ],
+   "chain": "ethereum",
+   "attack_class": "mixer_launderer",
+   "jurisdiction": "ofac",
+   "description": ""
+  },
+  {
+   "name": "FTX Collapse",
+   "date": "2022-11-11",
+   "category": "exchange_collapse",
+   "impact_usd": 8000000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/usao-sdny/pr/samuel-bankman-fried-sentenced-25-years-prison"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": ""
+  },
+  {
+   "name": "Euler Finance Exploit",
+   "date": "2023-03-13",
+   "category": "defi_exploit",
+   "impact_usd": 197000000,
+   "on_chain_addresses": [
+    "0xb66cd966670d962c227b3eaba30a872dbfb995db"
+   ],
+   "source_urls": [
+    "https://rekt.news/euler-rekt/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Donation/liquidation abuse of EIP-3156 flash-loans."
+  },
+  {
+   "name": "Multichain Bridge Shutdown",
+   "date": "2023-07-14",
+   "category": "bridge_exploit",
+   "impact_usd": 126300000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/multichain-r3kt",
+    "https://rekt.news/multichain-rekt2"
+   ],
+   "chain": "other",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "global",
+   "description": "Multichain CEO Zhaojun held all bridge keys and had been in Chinese custody since 21 May 2023; bridge addresses were drained of about $126.3M, roughly 50% of the Fantom bridge and 80% of the Moonriver bridge, and the protocol shut down."
+  },
+  {
+   "name": "Poloniex Hot-Wallet Compromise",
+   "date": "2023-11-10",
+   "category": "exchange_breach",
+   "impact_usd": 126000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/poloniex-rekt",
+    "https://therecord.media/poloniex-cryptocurrency-platform-millions-stolen"
+   ],
+   "chain": "other",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "global",
+   "description": "Poloniex hot wallets drained across chains. PeckShield put the loss at about $125M: $56M in ETH, $48M in TRX and $18M in BTC."
+  },
+  {
+   "name": "Orbit Bridge Exploit",
+   "date": "2023-12-31",
+   "category": "bridge_exploit",
+   "impact_usd": 81500000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/orbit-bridge-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "global",
+   "description": "Orbit Chain's Ethereum bridge lost about $81.5M in the final hours of 2023. The post-mortem raises a possible Lazarus link; no attribution is confirmed."
+  },
+  {
+   "name": "CoW Swap Frontend DNS Hijack",
+   "date": "2024-03-20",
+   "category": "frontend_compromise",
+   "impact_usd": 12000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.cowswap.exchange/incident-report-2024-03"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "global",
+   "description": ""
+  },
+  {
+   "name": "Garantex OFAC Designation",
+   "date": "2022-04-05",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy0727"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "Russian-Estonian exchange sanctioned; USDT-on-Tron operations continued via lineage."
+  },
+  {
+   "name": "Grinex Rebrand",
+   "date": "2025-03-10",
+   "category": "entity_reconstitution",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/sb0225",
+    "https://www.justice.gov/opa/pr/garantex-cryptocurrency-exchange-disrupted-international-operation",
+    "https://www.chainalysis.com/blog/a7a5-grinex-russian-crypto-economy-ofac-sanctions-august-2025/"
+   ],
+   "chain": "tron",
+   "attack_class": "entity_lineage_evader",
+   "jurisdiction": "global",
+   "description": "After the March 2025 seizure of Garantex infrastructure and the related indictments, Garantex moved its customer base and funds to a successor exchange, Grinex. Grinex's primary token A7A5 runs on both Tron and Ethereum."
+  },
+  {
+   "name": "A7A5 State-Actor Stablecoin",
+   "date": "2025-01-28",
+   "category": "state_actor_rail",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.gov.uk/government/news/uk-targets-sanctions-circumvention-and-crypto-networks-exploited-by-russia",
+    "https://www.elliptic.co/insights/the-rise-of-a7a5-the-ruble-stablecoin-now-transfers-1-billion-per-day/",
+    "https://home.treasury.gov/news/press-releases/sb0225"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "global",
+   "description": "First issuance of the rouble-backed token A7A5 on 28 January 2025 (1.5 million tokens). Issued by the Kyrgyzstani firm Old Vector on Tron and Ethereum; UK sanctions cite $9.3bn moved through the surrounding infrastructure."
+  },
+  {
+   "name": "Iran IRGC USDT Rails",
+   "date": "2024-10-03",
+   "category": "state_actor_rail",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy2532"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": ""
+  },
+  {
+   "name": "Samourai Wallet Indictment",
+   "date": "2024-04-24",
+   "category": "mixer_enforcement",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/usao-sdny/pr/founders-cryptocurrency-mixing-service-samourai-wallet-arrested-and-charged"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "mixer_launderer",
+   "jurisdiction": "global",
+   "description": ""
+  },
+  {
+   "name": "Iranian Ransomware Ring",
+   "date": "2018-11-28",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/sm556"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "No per-designation address list is published for this action; addresses previously shown here were taken from the global SDN pool and were not attributable to it."
+  },
+  {
+   "name": "Lazarus Group Address Drop 1",
+   "date": "2020-03-02",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/sm924"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "ofac",
+   "description": "No per-designation address list is published for this action; addresses previously shown here were taken from the global SDN pool and were not attributable to it."
+  },
+  {
+   "name": "Suex OTC",
+   "date": "2021-09-21",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy0364"
+   ],
+   "chain": "ethereum",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "ofac",
+   "description": "No per-designation address list is published for this action; addresses previously shown here were taken from the global SDN pool and were not attributable to it."
+  },
+  {
+   "name": "Chatex",
+   "date": "2021-11-08",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy0471"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "ofac",
+   "description": "No per-designation address list is published for this action; addresses previously shown here were taken from the global SDN pool and were not attributable to it."
+  },
+  {
+   "name": "Bitzlato",
+   "date": "2023-01-18",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.fincen.gov/news/news-releases/fincen-identifies-virtual-currency-exchange-bitzlato-primary-money-laundering",
+    "https://www.chainalysis.com/blog/us-authorities-shut-down-high-risk-exchange-bitzlato/"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "us",
+   "description": "FinCEN identified Bitzlato as a primary money laundering concern on 18 January 2023 — the first order under the Section 9714 authority — alongside a DOJ action. This was not an OFAC designation; Bitzlato does not appear on the SDN list."
+  },
+  {
+   "name": "Blender.io",
+   "date": "2022-05-06",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy0768"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "mixer_launderer",
+   "jurisdiction": "ofac",
+   "description": "No per-designation address list is published for this action; addresses previously shown here were taken from the global SDN pool and were not attributable to it."
+  },
+  {
+   "name": "Tornado Cash",
+   "date": "2022-08-08",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy0916"
+   ],
+   "chain": "ethereum",
+   "attack_class": "mixer_launderer",
+   "jurisdiction": "ofac",
+   "description": "No per-designation address list is published for this action; addresses previously shown here were taken from the global SDN pool and were not attributable to it."
+  },
+  {
+   "name": "Garantex",
+   "date": "2022-04-05",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy0727"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "No per-designation address list is published for this action; addresses previously shown here were taken from the global SDN pool and were not attributable to it."
+  },
+  {
+   "name": "Sinbad.io Mixer",
+   "date": "2023-11-29",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy1916"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "mixer_launderer",
+   "jurisdiction": "ofac",
+   "description": "No per-designation address list is published for this action; addresses previously shown here were taken from the global SDN pool and were not attributable to it."
+  },
+  {
+   "name": "Genesis Crypto",
+   "date": "2023-03-07",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy1367"
+   ],
+   "chain": "ethereum",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "ofac",
+   "description": "No per-designation address list is published for this action; addresses previously shown here were taken from the global SDN pool and were not attributable to it."
+  },
+  {
+   "name": "Hamas Wallets Round 1",
+   "date": "2023-10-18",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy1802"
+   ],
+   "chain": "ethereum",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "No per-designation address list is published for this action; addresses previously shown here were taken from the global SDN pool and were not attributable to it."
+  },
+  {
+   "name": "Hamas Wallets Round 2",
+   "date": "2023-11-14",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy1896"
+   ],
+   "chain": "ethereum",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "No per-designation address list is published for this action; addresses previously shown here were taken from the global SDN pool and were not attributable to it."
+  },
+  {
+   "name": "Fentanyl Precursor Wallets",
+   "date": "2023-10-03",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy1779"
+   ],
+   "chain": "ethereum",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "No per-designation address list is published for this action; addresses previously shown here were taken from the global SDN pool and were not attributable to it."
+  },
+  {
+   "name": "Russian Facilitation Ring",
+   "date": "2023-06-14",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy1541"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "No per-designation address list is published for this action; addresses previously shown here were taken from the global SDN pool and were not attributable to it."
+  },
+  {
+   "name": "North Korea IT Worker Ring",
+   "date": "2023-05-23",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy1499"
+   ],
+   "chain": "ethereum",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "ofac",
+   "description": "No per-designation address list is published for this action; addresses previously shown here were taken from the global SDN pool and were not attributable to it."
+  },
+  {
+   "name": "Cambodia Pig Butchering Ring",
+   "date": "2023-12-12",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy1963"
+   ],
+   "chain": "tron",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "ofac",
+   "description": "No per-designation address list is published for this action; addresses previously shown here were taken from the global SDN pool and were not attributable to it."
+  },
+  {
+   "name": "Iran IRGC Facilitators",
+   "date": "2024-10-03",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy2532"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "No per-designation address list is published for this action; addresses previously shown here were taken from the global SDN pool and were not attributable to it."
+  },
+  {
+   "name": "Houthi Funding Network",
+   "date": "2024-04-05",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy2231"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "No per-designation address list is published for this action; addresses previously shown here were taken from the global SDN pool and were not attributable to it."
+  },
+  {
+   "name": "Cryptex CEX",
+   "date": "2024-09-26",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy2590"
+   ],
+   "chain": "ethereum",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "ofac",
+   "description": "No per-designation address list is published for this action; addresses previously shown here were taken from the global SDN pool and were not attributable to it."
+  },
+  {
+   "name": "PM2BTC Mixer Indictment",
+   "date": "2024-09-26",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy2590"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "mixer_launderer",
+   "jurisdiction": "ofac",
+   "description": "No per-designation address list is published for this action; addresses previously shown here were taken from the global SDN pool and were not attributable to it."
+  },
+  {
+   "name": "Hamas Financial Facilitators 2024",
+   "date": "2024-03-27",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy2229"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "No per-designation address list is published for this action; addresses previously shown here were taken from the global SDN pool and were not attributable to it."
+  },
+  {
+   "name": "North Korea Crypto Theft 2025",
+   "date": "2025-02-21",
+   "category": "exchange_breach",
+   "impact_usd": 1500000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.ic3.gov/PSA/2025/PSA250226"
+   ],
+   "chain": "ethereum",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "us",
+   "description": "Theft of approximately $1.5bn in virtual assets from the Bybit exchange on or about 21 February 2025. The FBI attributes the activity to North Korea and refers to it as TraderTraitor. No OFAC designation accompanied this action."
+  },
+  {
+   "name": "Grinex Designation",
+   "date": "2025-08-14",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://ofac.treasury.gov/recent-actions/20250814",
+    "https://home.treasury.gov/news/press-releases/sb0225"
+   ],
+   "chain": "tron",
+   "attack_class": "entity_lineage_evader",
+   "jurisdiction": "ofac",
+   "description": "OFAC designated GRINEX (Moscow) under CYBER4 on 14 August 2025 as the successor to Garantex Europe OU. The UK's OFSI sanctioned Grinex on 20 August 2025."
+  },
+  {
+   "name": "Iran UAV Procurement Crypto",
+   "date": "2024-12-18",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy2720"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "No per-designation address list is published for this action; addresses previously shown here were taken from the global SDN pool and were not attributable to it."
+  },
+  {
+   "name": "Ronin",
+   "date": "2022-03-23",
+   "category": "bridge_exploit",
+   "impact_usd": 625000000.0,
+   "on_chain_addresses": [
+    "0x098b716b8aaf21512996dc57eb0615e2383e2f96",
+    "0x1a2a1c938ce3ec39b6d47113c7955baa9dd454f2",
+    "0xe708f17240732bbfa1baa8513f66b665fbc7ce10"
+   ],
+   "source_urls": [
+    "https://rekt.news/ronin-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: ronin-rekt)"
+  },
+  {
+   "name": "Wormhole",
+   "date": "2022-02-02",
+   "category": "bridge_exploit",
+   "impact_usd": 326000000.0,
+   "on_chain_addresses": [
+    "0x629e7da20197a5429d30da36e77d06cdf796b71a"
+   ],
+   "source_urls": [
+    "https://rekt.news/wormhole-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: wormhole-rekt)"
+  },
+  {
+   "name": "BSC Token Hub",
+   "date": "2022-10-06",
+   "category": "bridge_exploit",
+   "impact_usd": 570000000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "bsc",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "Nomad",
+   "date": "2022-08-01",
+   "category": "bridge_exploit",
+   "impact_usd": 190000000.0,
+   "on_chain_addresses": [
+    "0xb92336759618f55bd0f8313bd843604592e27bd8",
+    "0x56d8b635a7c88fd1104d23d632af40c1c3aac4e3",
+    "0xbf293d5138a2a1ba407b43672643434c43827179",
+    "0xb5c55f76f90cc528b2609109ca14d8d84593590e",
+    "0x9634445e293a87ab77ca3cf5b43da94aabc544b6"
+   ],
+   "source_urls": [
+    "https://rekt.news/nomad-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: nomad-rekt)"
+  },
+  {
+   "name": "Beanstalk",
+   "date": "2022-04-17",
+   "category": "governance_attack",
+   "impact_usd": 181000000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "Wintermute",
+   "date": "2022-09-20",
+   "category": "key_compromise",
+   "impact_usd": 160000000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "Harmony Horizon Bridge",
+   "date": "2022-06-24",
+   "category": "bridge_exploit",
+   "impact_usd": 100000000.0,
+   "on_chain_addresses": [
+    "0x0d043128146654c7683fbf30ac98d7b2285ded00",
+    "0xf845a7ee8477ad1fb4446651e548901a2635a915",
+    "0x812d8622c6f3c45959439e7ede3c580da06f8f25",
+    "0xf9fb1c508ff49f78b60d3a96dea99fa5d7f3a8a6",
+    "0x2dccdb493827e15a5dc8f8b72147e6c4a5620857"
+   ],
+   "source_urls": [
+    "https://rekt.news/harmony-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: harmony-rekt)"
+  },
+  {
+   "name": "Mango Markets",
+   "date": "2022-10-11",
+   "category": "market_manipulation",
+   "impact_usd": 117000000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "solana",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: mango-markets-rekt)"
+  },
+  {
+   "name": "FTX Hack",
+   "date": "2022-11-11",
+   "category": "exchange_breach",
+   "impact_usd": 477000000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "Euler Finance",
+   "date": "2023-03-13",
+   "category": "defi_exploit",
+   "impact_usd": 197000000.0,
+   "on_chain_addresses": [
+    "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+    "0xc66dfa84bc1b93df194bd964a41282da65d73c9a"
+   ],
+   "source_urls": [
+    "https://rekt.news/euler-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: euler-rekt)"
+  },
+  {
+   "name": "Multichain",
+   "date": "2023-07-07",
+   "category": "bridge_exploit",
+   "impact_usd": 125000000.0,
+   "on_chain_addresses": [
+    "0x9d5765ae1c95c21d4cc3b1d5bba71bad3b012b68",
+    "0xefeef8e968a0db92781ac7b3b7c821909ef10c88",
+    "0x418ed2554c010a0c63024d1da3a93b4dc26e5bb7",
+    "0x622e5f32e9ed5318d3a05ee2932fd3e118347ba0",
+    "0x48bead89e696ee93b04913cb0006f35adb844537"
+   ],
+   "source_urls": [
+    "https://rekt.news/multichain-rekt2"
+   ],
+   "chain": "ethereum",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: multichain-rekt2)"
+  },
+  {
+   "name": "Atomic Wallet",
+   "date": "2023-06-02",
+   "category": "wallet_compromise",
+   "impact_usd": 100000000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: atomic-wallet-rekt)"
+  },
+  {
+   "name": "Poloniex",
+   "date": "2023-11-10",
+   "category": "exchange_breach",
+   "impact_usd": 126000000.0,
+   "on_chain_addresses": [
+    "0x0a5984f86200415894821bfefc1c1de036dbf9e7",
+    "bc1qnpc7u2ha7ct9c458rrqsawylz9e9j6jvkvzttt",
+    "0xa910f92acdaf488fa6ef02174fb86208ad7722ba",
+    "0x5c2aeb0bc2f6597470698b3b31f606c74c5ec551",
+    "0x93f6344465e398de70c145c470bc28d46756ec4a"
+   ],
+   "source_urls": [
+    "https://rekt.news/poloniex-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: poloniex-rekt)"
+  },
+  {
+   "name": "Mixin Network",
+   "date": "2023-09-23",
+   "category": "exchange_breach",
+   "impact_usd": 200000000.0,
+   "on_chain_addresses": [
+    "0x52e86988bd07447c596e9b0c7765f8500113104c",
+    "0x3b5fb9d9da3546e9ce6e5aa3cceca14c8d20041e",
+    "0xb5d631a74ad9c9efcf96d6e9e2fabcb75c67eafa",
+    "bc1qq7uefmz6nng5c4dzs9mwrxxyh9sxg5cjg85hes"
+   ],
+   "source_urls": [
+    "https://rekt.news/mixin-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: mixin-rekt)"
+  },
+  {
+   "name": "KyberSwap",
+   "date": "2023-11-23",
+   "category": "defi_exploit",
+   "impact_usd": 48000000.0,
+   "on_chain_addresses": [
+    "0x50275e0b7261559ce1644014d4b78d4aa63be836",
+    "0xc9b826bad20872eb29f9b1d8af4befe8460b50c6",
+    "0x5e42dd64266c3852cad3d294f71b171459cf0a48",
+    "0x84e66f86c28502c0fc8613e1d9cbbed806f7adb4"
+   ],
+   "source_urls": [
+    "https://rekt.news/kyberswap-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: kyberswap-rekt)"
+  },
+  {
+   "name": "Curve Finance Reentrancy",
+   "date": "2023-07-30",
+   "category": "defi_exploit",
+   "impact_usd": 73000000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "Stake.com",
+   "date": "2023-09-04",
+   "category": "key_compromise",
+   "impact_usd": 41000000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "CoinEx",
+   "date": "2023-09-12",
+   "category": "exchange_breach",
+   "impact_usd": 55000000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "Alphapo",
+   "date": "2023-07-23",
+   "category": "exchange_breach",
+   "impact_usd": 60000000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "HTX Hot Wallet",
+   "date": "2023-11-22",
+   "category": "exchange_breach",
+   "impact_usd": 30000000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "Orbit Bridge",
+   "date": "2023-12-31",
+   "category": "bridge_exploit",
+   "impact_usd": 81000000.0,
+   "on_chain_addresses": [
+    "0x9263e7873613ddc598a701709875634819176aff",
+    "0x70462bfb204bf3ccb0560f259072f8e3a85b3512"
+   ],
+   "source_urls": [
+    "https://rekt.news/orbit-bridge-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: orbit-bridge-rekt)"
+  },
+  {
+   "name": "Radiant Capital Oct",
+   "date": "2024-10-16",
+   "category": "defi_exploit",
+   "impact_usd": 50000000.0,
+   "on_chain_addresses": [
+    "0x57ba8957ed2ff2e7ae38f4935451e81ce1eefbf5",
+    "0xf4b1486dd74d07706052a33d31d7c0aafd0659e1",
+    "0xd50cf00b6e600dd036ba8ef475677d816d6c4281",
+    "0x30798cfe2cca822321ceed7e6085e633aabc492f",
+    "0xa950974f64aa33f27f6c5e017eee93bf7588ed07"
+   ],
+   "source_urls": [
+    "https://rekt.news/radiant-capital-rekt2"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: radiant-capital-rekt2)"
+  },
+  {
+   "name": "PlayDapp",
+   "date": "2024-02-09",
+   "category": "key_compromise",
+   "impact_usd": 290000000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "Munchables",
+   "date": "2024-03-27",
+   "category": "insider_attack",
+   "impact_usd": 62000000.0,
+   "on_chain_addresses": [
+    "0x6e8836f050a315611208a5cd7e228701563d09c5",
+    "0x4890e32a6a631ba451b7823dad39e88614f59c97",
+    "0x6be96b68a46879305c905ccafff02b2519e78055",
+    "0x9976fe30dac6063666eea87133dfad1d5ec27c5e",
+    "0x84e86b461a3063ad255575b30756bdc4d051a04b"
+   ],
+   "source_urls": [
+    "https://rekt.news/munchables-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: munchables-rekt)"
+  },
+  {
+   "name": "DMM Bitcoin",
+   "date": "2024-05-31",
+   "category": "exchange_breach",
+   "impact_usd": 305000000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "WazirX",
+   "date": "2024-07-18",
+   "category": "exchange_breach",
+   "impact_usd": 230000000.0,
+   "on_chain_addresses": [
+    "0xc6873ce725229099caf5ac6078f30f48ec6c7e2e",
+    "0x6eedf92fb92dd68a270c3205e96dccc527728066",
+    "0xc891b507a7c109179d38e2cb4de6cd8dc70d2ad4",
+    "0x27fd43babfbe83a81d14665b1a6fb8030a60c9b4",
+    "0x04b21735e93fa3f8df70e2da89e6922616891a88"
+   ],
+   "source_urls": [
+    "https://rekt.news/wazirx-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: wazirx-rekt)"
+  },
+  {
+   "name": "Indodax",
+   "date": "2024-09-11",
+   "category": "exchange_breach",
+   "impact_usd": 22000000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "BingX",
+   "date": "2024-09-20",
+   "category": "exchange_breach",
+   "impact_usd": 52000000.0,
+   "on_chain_addresses": [
+    "0xf7e8033366166f92eb477b7b38e0d47d47b43326",
+    "0xb0146aec3593410c8307b570af69adf4d74678b3",
+    "0x940362b46faf7df48af1c8989d809f50466b5fca",
+    "0x1dd7daf089c16856155fefd7e2170966bb6b3aee",
+    "0x719981cf7d1a1dc681a1cf0c6b1eeee090d0fed6"
+   ],
+   "source_urls": [
+    "https://rekt.news/bingx-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: bingx-rekt)"
+  },
+  {
+   "name": "Penpie",
+   "date": "2024-09-03",
+   "category": "defi_exploit",
+   "impact_usd": 27000000.0,
+   "on_chain_addresses": [
+    "0x7a2f4d625fb21f5e51562ce8dc2e722e12a61d1b",
+    "0xc0eb7e6e2b94aa43bdd0c60e645fe915d5c6eb84",
+    "0x0ab305033592e16db7d8e77d613f8d172a76ddc9",
+    "0x4bc9815b859c8172cee1ab2cd372fd0eb00eb487",
+    "0x4af4c234b8cb6e060797e87afb724cfb1d320bb7"
+   ],
+   "source_urls": [
+    "https://rekt.news/penpie-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: penpie-rekt)"
+  },
+  {
+   "name": "CoW Swap Frontend",
+   "date": "2024-03-20",
+   "category": "frontend_compromise",
+   "impact_usd": 12000000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "LI.FI",
+   "date": "2024-07-16",
+   "category": "defi_exploit",
+   "impact_usd": 10000000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "Ledger Connect Kit",
+   "date": "2023-12-14",
+   "category": "frontend_compromise",
+   "impact_usd": 484000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: ledger-rekt)"
+  },
+  {
+   "name": "Sonne Finance",
+   "date": "2024-05-15",
+   "category": "defi_exploit",
+   "impact_usd": 20000000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "Gala Games",
+   "date": "2024-05-20",
+   "category": "insider_attack",
+   "impact_usd": 21000000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "Dough Finance",
+   "date": "2024-07-12",
+   "category": "defi_exploit",
+   "impact_usd": 1800000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "Fortress Loans",
+   "date": "2022-05-09",
+   "category": "governance_attack",
+   "impact_usd": 3000000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "bsc",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "Ankr",
+   "date": "2022-12-02",
+   "category": "key_compromise",
+   "impact_usd": 5000000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "bsc",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "Deus Finance",
+   "date": "2023-05-05",
+   "category": "defi_exploit",
+   "impact_usd": 6500000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "Earning Farm",
+   "date": "2024-05-06",
+   "category": "defi_exploit",
+   "impact_usd": 300000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "Rho Markets",
+   "date": "2024-07-19",
+   "category": "oracle_manipulation",
+   "impact_usd": 7600000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "ByBit Feb 2025",
+   "date": "2025-02-21",
+   "category": "exchange_breach",
+   "impact_usd": 1500000000.0,
+   "on_chain_addresses": [
+    "0x47666fab8bd0ac7003bce3f5c3585383f09486e2",
+    "0x1db92e2eebc8e0c075a02bea49a2935bcd2dfcf4"
+   ],
+   "source_urls": [
+    "https://rekt.news/bybit-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: bybit-rekt)"
+  },
+  {
+   "name": "Phemex",
+   "date": "2025-01-23",
+   "category": "exchange_breach",
+   "impact_usd": 69000000.0,
+   "on_chain_addresses": [
+    "0x50be13b54f3eebbe415d20250598d81280e56772",
+    "0x392d99ec0348172c046cd64b85c21df0927ab946",
+    "0xe9aa4a999ca1d9093054cf4f5dc221a06d433650",
+    "0x5b34414e95a8b8d0b16a39baf5b97cec1d517e22",
+    "0x140dea3b704d724ddff41597b35a10ce0189661f"
+   ],
+   "source_urls": [
+    "https://rekt.news/phemex-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: phemex-rekt)"
+  },
+  {
+   "name": "Abstract",
+   "date": "2025-03-28",
+   "category": "frontend_compromise",
+   "impact_usd": 2100000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "Infini",
+   "date": "2025-02-24",
+   "category": "key_compromise",
+   "impact_usd": 50000000.0,
+   "on_chain_addresses": [
+    "0xc49b5e5b9da66b9126c1a62e9761e6b2147de3e1",
+    "0xfcc8ad911976d752890f2140d9f4edd2c64a6e49",
+    "0x9a79f4105a4e1a050ba0b42f25351d394fa7e1dc",
+    "0x3ac96134fb0e42a52d33045aee50b89790f05ed0"
+   ],
+   "source_urls": [
+    "https://rekt.news/infini-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: infini-rekt)"
+  },
+  {
+   "name": "zkLend",
+   "date": "2025-02-12",
+   "category": "defi_exploit",
+   "impact_usd": 9500000.0,
+   "on_chain_addresses": [
+    "0x645c77833833a6654f7edaa977ebeabc680a9109",
+    "0x93920786e0fda8496248c4447e2e082da69b6c40",
+    "0x34e5dc779cb705200e951239b6a89aaf5c7dbfc1",
+    "0xcf677c7520e02aca89bc70431eac891e94273e8a",
+    "0x0b7d061d91018aab823a755020e625ffe8b93074"
+   ],
+   "source_urls": [
+    "https://rekt.news/zklend-rekt"
+   ],
+   "chain": "starknet",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: zklend-rekt)"
+  },
+  {
+   "name": "Moby",
+   "date": "2025-01-07",
+   "category": "key_compromise",
+   "impact_usd": 2500000.0,
+   "on_chain_addresses": [
+    "0x2a566d111d0a5be888fec5f3834434af3245bb1b",
+    "0x6a92d4840309f447922114a349984a1d09a51470"
+   ],
+   "source_urls": [
+    "https://rekt.news/mobytrade-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: mobytrade-rekt)"
+  },
+  {
+   "name": "Orange Finance",
+   "date": "2025-03-04",
+   "category": "defi_exploit",
+   "impact_usd": 790000.0,
+   "on_chain_addresses": [
+    "0x6fa2af9a4d6ffe654361f713780963c10412e7c3",
+    "0x496e5a7ba67735c7ee5eb81ef07b65b909a31345",
+    "0x17c8ea17f174b5fa49d5090933ff28ce2df10a3c",
+    "0xeb0f537a7a1c3e38d4f57026982c11f6886233d7",
+    "0xe1b68841e764cc31be1eb1e59d156a4ed1217c2c"
+   ],
+   "source_urls": [
+    "https://rekt.news/orange-finance-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem (slug: orange-finance-rekt)"
+  },
+  {
+   "name": "zkSync",
+   "date": "2025-04-15",
+   "category": "defi_exploit",
+   "impact_usd": 5000000.0,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/leaderboard/"
+   ],
+   "chain": "zksync",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Rekt.news post-mortem entry."
+  },
+  {
+   "name": "Helix Mixer Indictment",
+   "date": "2020-02-13",
+   "category": "mixer_indictment",
+   "impact_usd": 300000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/archives/opa/pr/ohio-resident-charged-operating-darknet-based-bitcoin-mixer-which-laundered-over-300-million"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "mixer_launderer",
+   "jurisdiction": "us",
+   "description": "Larry Harmon of Akron, Ohio charged in the District of Columbia with operating Helix, a darknet bitcoin mixer run 2014-2017 and linked to the Grams search engine. The indictment alleges Helix moved over 350,000 BTC, valued at over $300M at the time."
+  },
+  {
+   "name": "Bitcoin Fog Indictment",
+   "date": "2021-04-28",
+   "category": "mixer_indictment",
+   "impact_usd": 335000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/archives/opa/pr/individual-arrested-and-charged-operating-notorious-darknet-cryptocurrency-mixer"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "mixer_launderer",
+   "jurisdiction": "us",
+   "description": "Roman Sterlingov arrested at Los Angeles International Airport and charged in the District of Columbia with operating Bitcoin Fog, the longest-running darknet bitcoin mixer, from 2011. Bitcoin Fog moved over 1.2 million BTC, valued at approximately $335M at the time."
+  },
+  {
+   "name": "AlphaBay Shutdown",
+   "date": "2017-07-20",
+   "category": "darknet_market_takedown",
+   "impact_usd": 1000000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/opa/pr/alphabay-largest-online-dark-market-shut-down"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "mixer_launderer",
+   "jurisdiction": "us",
+   "description": "World's largest darknet market shut down; principal Alexandre Cazes deceased."
+  },
+  {
+   "name": "BTC-e / WEX Founder Indictment",
+   "date": "2017-07-26",
+   "category": "unlicensed_exchange",
+   "impact_usd": 4000000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/usao-ndca/pr/russian-national-and-bitcoin-exchange-charged-21-count-indictment-operating-alleged"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "us",
+   "description": "Alexander Vinnik charged; BTC-e laundered $4B for Mt. Gox hackers + ransomware."
+  },
+  {
+   "name": "Welcome To Video Child Exploitation Takedown",
+   "date": "2019-10-16",
+   "category": "darknet_exploitation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/opa/pr/south-korean-national-and-hundreds-others-charged-worldwide-takedown-largest-darknet-child"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "us",
+   "description": "Jong Woo Son arrested; blockchain analysis identified 337 users globally."
+  },
+  {
+   "name": "Bitfinex 2016 Hack Recovery + Arrests",
+   "date": "2022-02-08",
+   "category": "exchange_breach",
+   "impact_usd": 4500000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/opa/pr/two-arrested-alleged-conspiracy-launder-45-billion-stolen-cryptocurrency"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "us",
+   "description": "Ilya Lichtenstein + Heather Morgan charged; 94K BTC from 2016 Bitfinex hack seized ($3.6B at arrest)."
+  },
+  {
+   "name": "Hydra Marketplace Takedown",
+   "date": "2022-04-05",
+   "category": "darknet_market_takedown",
+   "impact_usd": 5200000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/archives/opa/pr/justice-department-investigation-leads-shutdown-largest-online-darknet-marketplace"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "mixer_launderer",
+   "jurisdiction": "us",
+   "description": "German BKA + DOJ takedown; Hydra processed $5.2B — 80% of global darknet crypto flows."
+  },
+  {
+   "name": "Mango Markets Exploit Indictment",
+   "date": "2023-01-20",
+   "category": "defi_exploit",
+   "impact_usd": 110000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/usao-sdny/pr/us-attorney-announces-charges-crypto-token-scheme-defrauded-mango-markets-110-million"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "us",
+   "description": "Eisenberg charged with market manipulation; oracle-price attack drained Mango's treasury."
+  },
+  {
+   "name": "ChipMixer Takedown",
+   "date": "2023-03-15",
+   "category": "mixer_takedown",
+   "impact_usd": 3000000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/archives/opa/pr/justice-department-investigation-leads-takedown-darknet-cryptocurrency-mixer-processed-over-3"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "mixer_launderer",
+   "jurisdiction": "us",
+   "description": "ChipMixer seized by Europol/DOJ; processed $3B, used by Lazarus + ransomware."
+  },
+  {
+   "name": "Binance/BAM Trading Enforcement",
+   "date": "2023-11-21",
+   "category": "exchange_enforcement",
+   "impact_usd": 4300000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/opa/pr/binance-and-ceo-plead-guilty-federal-charges-4b-resolution"
+   ],
+   "chain": "ethereum",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "us",
+   "description": "Binance plea: $4.3B — BSA violations, AML failures, Iran/Cuba sanctions breaches."
+  },
+  {
+   "name": "FTX / Sam Bankman-Fried Conviction",
+   "date": "2023-11-02",
+   "category": "exchange_fraud",
+   "impact_usd": 8000000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/usao-sdny/pr/samuel-bankman-fried-convicted-seven-federal-crimes-related-his-multi-billion-dollar"
+   ],
+   "chain": "ethereum",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "us",
+   "description": "SBF convicted of wire fraud, money laundering, campaign finance violations."
+  },
+  {
+   "name": "Samourai Wallet Founders Indictment",
+   "date": "2024-04-24",
+   "category": "mixer_indictment",
+   "impact_usd": 2000000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/usao-sdny/pr/founders-and-ceo-cryptocurrency-mixing-service-arrested-and-charged-money-laundering"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "mixer_launderer",
+   "jurisdiction": "us",
+   "description": "Keonne Rodriguez + William Hill charged operating Whirlpool + Ricochet; $2B laundered."
+  },
+  {
+   "name": "Genesis Market Takedown",
+   "date": "2023-04-05",
+   "category": "darknet_market_takedown",
+   "impact_usd": 8700000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/opa/pr/criminal-marketplace-disrupted-international-cyber-operation"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "us",
+   "description": "Genesis seized — crime-as-a-service for stolen digital identities."
+  },
+  {
+   "name": "North Korea Lazarus Harmony Bridge",
+   "date": "2022-06-23",
+   "category": "bridge_exploit",
+   "impact_usd": 100000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy1537"
+   ],
+   "chain": "ethereum",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "us",
+   "description": "Lazarus drained Harmony's Horizon bridge; validators compromised. OFAC sanctioned."
+  },
+  {
+   "name": "Euler Finance Flash Loan Exploit",
+   "date": "2023-03-13",
+   "category": "defi_exploit",
+   "impact_usd": 197000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/criminal/criminal-ccips"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "us",
+   "description": "Flash loan + donation-function manipulation; attacker returned funds Mar 25 2023."
+  },
+  {
+   "name": "Multichain Bridge Exploit",
+   "date": "2023-07-06",
+   "category": "bridge_exploit",
+   "impact_usd": 126000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/multichain-rekt2/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "us",
+   "description": "Multichain bridge drained after team disappearance; keys allegedly seized by Chinese authorities."
+  },
+  {
+   "name": "Ledger Connect Kit Compromise",
+   "date": "2023-12-14",
+   "category": "frontend_compromise",
+   "impact_usd": 600000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/ledger-rekt/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "us",
+   "description": "Phishing wallet injected into npm; 484 accounts drained before Ledger / Cloudflare shutdown."
+  },
+  {
+   "name": "Wormhole Bridge Exploit (Jump backed)",
+   "date": "2022-02-02",
+   "category": "bridge_exploit",
+   "impact_usd": 326000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/wormhole-rekt/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "us",
+   "description": "Wormhole bridge signature validation bug; 120K wETH minted without backing. Jump recapitalised."
+  },
+  {
+   "name": "Poloniex Exchange Breach",
+   "date": "2023-11-06",
+   "category": "exchange_breach",
+   "impact_usd": 120000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/poloniex-rekt/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "us",
+   "description": "Poloniex hot wallets compromised; 170K ETH + 2B TRX + stables drained."
+  },
+  {
+   "name": "Atomic Wallet Exploit",
+   "date": "2023-06-03",
+   "category": "wallet_breach",
+   "impact_usd": 100000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/atomic-wallet-rekt/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "us",
+   "description": "Atomic Wallet RNG/seed vulnerability — Lazarus Group attribution per Chainalysis."
+  },
+  {
+   "name": "Munchables Exploit",
+   "date": "2024-03-26",
+   "category": "defi_exploit",
+   "impact_usd": 62500000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/munchables-rekt/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "us",
+   "description": "Insider dev (allegedly DPRK) initialised Munchables with backdoor; funds returned after doxing."
+  },
+  {
+   "name": "WazirX Hack",
+   "date": "2024-07-18",
+   "category": "exchange_breach",
+   "impact_usd": 235000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/wazirx-rekt/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "us",
+   "description": "Multi-sig wallet drained; Lazarus attribution per Elliptic. India's largest exchange."
+  },
+  {
+   "name": "Radiant Capital Cross-Chain Exploit",
+   "date": "2024-10-16",
+   "category": "defi_exploit",
+   "impact_usd": 58000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/radiant-capital-rekt/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "us",
+   "description": "Three-sig multi-sig compromised via blind-signing trojan; Lazarus Group per Mandiant."
+  },
+  {
+   "name": "DMM Bitcoin Hack",
+   "date": "2024-05-31",
+   "category": "exchange_breach",
+   "impact_usd": 305000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy2687"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "us",
+   "description": "Japanese exchange drained; 4,502 BTC stolen. OFAC later designated TradeOgre-linked infrastructure."
+  },
+  {
+   "name": "BingX Hot Wallet Compromise",
+   "date": "2024-09-20",
+   "category": "exchange_breach",
+   "impact_usd": 52000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/bingx-rekt/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "us",
+   "description": "BingX hot wallets drained; reminiscent of 2023-era CEX key-management failures."
+  },
+  {
+   "name": "Penpie Reentrancy Exploit",
+   "date": "2024-09-03",
+   "category": "defi_exploit",
+   "impact_usd": 27000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/penpie-rekt/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "us",
+   "description": "Pendle yield-market integration; arbitrary market creation + reentrancy on getReward."
+  },
+  {
+   "name": "Bittensor Wallet Compromise",
+   "date": "2024-07-02",
+   "category": "wallet_breach",
+   "impact_usd": 8000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/bittensor-rekt/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "us",
+   "description": "PyPi supply-chain attack on bittensor package; subnet operator keys exposed."
+  },
+  {
+   "name": "Heco Bridge / HTX Exploit",
+   "date": "2023-11-22",
+   "category": "bridge_exploit",
+   "impact_usd": 110000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/heco-htx-rekt/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "us",
+   "description": "Justin Sun's HTX + Heco bridge drained same day; private key compromise suspected."
+  },
+  {
+   "name": "KyberSwap Elastic Exploit",
+   "date": "2023-11-22",
+   "category": "defi_exploit",
+   "impact_usd": 48800000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/kyberswap-rekt/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "us",
+   "description": "Precision-loss bug in tick math; attacker offered negotiations via on-chain messages."
+  },
+  {
+   "name": "Mixin Network Breach",
+   "date": "2023-09-23",
+   "category": "exchange_breach",
+   "impact_usd": 200000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/mixin-rekt/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "us",
+   "description": "Cloud service provider database for Mixin's deposit addresses breached."
+  },
+  {
+   "name": "OFAC SDN: CHEIL CREDIT BANK",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "TA3941uFAvmVibSkQ6fMJXxmaSNovX86mz",
+    "TA39q3p75XRSWYAEaSF7dANtyksoa3sLge",
+    "TBATDh41qMQ1yeVYecneEvhpfayYmkAQWS",
+    "TBwghbQMsBC5xcUxE7ZpYXhfDMXZAfiFv6",
+    "TBWRDpQsW1ZVPGGaBAwVLNb7iqmVBuM1nj",
+    "TBYRhsZR7Mdn9ezpGVLwZiNVnGm8wZGLAD",
+    "TBZefVsyQpzzxc2WSCLbZBECvxVdzGqdtC",
+    "TC5UNu3LGrjjVCuLNDdVgjm4oL5cQAyFRZ",
+    "TCA7AfTSuDmgYk2VaezfPuZF4Z4X8wxwcQ"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "tron",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: DPRK4). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: YAN, Xiaobing",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "12QtD5BFwRsdNsAZY76UVE1xyCGNTojH9h",
+    "1Kuf2Rd8mDyAViwBozGTNYnvWL8uYFrkVo",
+    "13f59kUM5FU8MfTG7DCEugYarDhSD7XCoC",
+    "1P3ZfGFLezzYGg9k5SVzQmnjyh7nrUmF2y",
+    "1EpMiZkQVekM5ij12nMiEwttFPcDK9XhX6",
+    "1JREJdZupiFhE7ZzQPtASuMCvvpXC7wRsC"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: SDNTK). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: KHORASHADIZADEH, Ali",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "149w62rY42aZBox8fGcmqNsXUzSStKeq8C"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER2). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: GHORBANIYAN, Mohammad",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "1AjZPMsnmpdK2Rv9KQNfMurTXinscVro9V"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER2). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: ZHENG, Fujing",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "17ezuJoT3XBbdcwFZbkTnrXbup11F4uhiy",
+    "1DH2xDH7TngrDU6LXciprKCBKNcPA1xX8A"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: SDNTK). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: ZHENG, Guanghua",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "33Kja69SQVc8kozpoP7Qw6HFtGxHkiWzTz",
+    "3MkUNScqf21EcfWq6T4x2MFgBeSTqhB5t6",
+    "18uKfaUjgG52rVeXEi3wxnveww7zZuECtE",
+    "LaizKtS5DUhPuP1nTQcc83MS7HwK6vk85z"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: SDNTK). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: LAZARUS GROUP",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "0x098B716B8Aaf21512996dC57EB0615e2383E2f96",
+    "0xa0e1c89Ef1a489c9C7dE96311eD5Ce5D32c20E4B",
+    "0x3Cffd56B47B7b41c56258D9C7731ABaDc360E073",
+    "0x53b6936513e738f44FB50d2b9476730C0Ab3Bfc1",
+    "0x35fB6f6DB4fb05e6A4cE86f2C93691425626d4b1",
+    "0xF7B31119c2682c88d88D455dBb9d5932c65Cf1bE",
+    "0x3e37627dEAA754090fBFbb8bd226c1CE66D255e9",
+    "0x08723392Ed15743cc38513C4925f5e6be5c17243"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "ethereum",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: DPRK3). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: TIAN, Yinyin",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "134r8iHv69xdT6p5qVKTsHrcUEuBVZAYak",
+    "15YK647qtoZQDzNrvY6HJL6QwXduLHfT28",
+    "1PfwHNxUnkpfkK9MKjMqzR3Xq3KCtq9u17",
+    "14kqryJUxM3a7aEi117KX9hoLUw592WsMR",
+    "1F2Gdug9ib9NQMhKMGGJczzMk5SuENoqrp",
+    "3F2sZ4jbhvDKQdGbHYPC6ZxFXEau2m5Lqj",
+    "1AXUTu9y3H8w4wYx4BjyFWgRhZKDhmcMrn",
+    "1Hn9ErTCPRP6j5UDBeuXPGuq5RtRjFJxJQ"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: DPRK3] [CYBER2). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: LI, Jiadong",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "1EfMVkxQQuZfBdocpJu6RUsCJvenQWbQyE",
+    "17UVSMegvrzfobKC82dHXpZLtLcqzW9stF",
+    "39eboeqYNFe2VoLC3mUGx4dh6GNhLB3D2q",
+    "39fhoB2DohisGBbHvvfmkdPdShT75CNHdX",
+    "3E6rY4dSCDW6y2bzJNwrjvTtdmMQjB6yeh",
+    "3EeR8FbcPbkcGj77D6ttneJxmsr3Nu7KGV",
+    "3HQRveQzPifZorZLDXHernc5zjoZax8U9f",
+    "3JXKQ81JzBqVbB8VHdV9Jtd7auWokkdPgY",
+    "3KHfXU24Bt3YD5Ef4J7uNp2buCuhrxfGen",
+    "3LbDu1rUXHNyiz4i8eb3KwkSSBMf7C583D",
+    "3MN8nYo1tt5hLxMwMbxDkXWd7Xu522hb9P",
+    "3N6WeZ6i34taX8Ditser6LKWBcXmt2XXL4"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: DPRK3] [CYBER2). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: POTEKHIN, Danil",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "1Q9UAQbcDezmyouFrzt94t4dSMxgsUfW1X",
+    "1Kys8fqDen8NGFUJ6AFcXfFW5qquuTH4eh",
+    "0x7F367cC41522cE07553e823bf3be79A889DEbe1B"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER2). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: KARASAVIDI, Dmitrii",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "1Q6saNmqKkyFB9mFR68Ck8F7Dp7dTopF2W",
+    "1DDA93oZPn7wte2eR1ABwcFoxUFxkKMwCf",
+    "0xd882cfc20f52f2599d84b8e8d58c7fb62cfe344b",
+    "LNwgtMxcKUQ51dw7bQL1yPQjBVZh6QEqsd",
+    "t1g7wowvQ8gn2v8jrU1biyJ26sieNqNsBJy",
+    "XnPFsRWTaSgiVauosEwQ6dEitGYXgwznz2",
+    "GPwg61XoHqQPNmAucFACuQ5H9sGCDv9TpS"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER2). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: LIFSHITS, Artem Mikhaylovich",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "12udabs2TkX7NXCSj6KpqXfakjE52ZPLhz",
+    "1DT3tenf14cxz9WFNxmYrXFbB6TFiVWA9U",
+    "0x901bb9583b24d97e995513c6778dc6888ab6870e",
+    "0xa7e5d5a720f06526557c513402f2e6b5fa20b008",
+    "Leo3j36nn1JcsUQruytQhFUdCdCH5YHMR3",
+    "Xs3vzQmNvAxRa3Xo8XzQqUb3BMgb9EogF4"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER2] [ELECTION-EO13848). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: ANDREYEV, Anton Nikolaeyvich",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "1Fz29BQp82pE3vXXcsZoMNQ3KSHfMzfMe3",
+    "1AeSq93WDNdLoEJ92sex7T8xQZoYYm8BtS",
+    "1AoxtfiBQ22DvbhqAN9Ctb8sULMRhrdwTr",
+    "18Qj1THHuETfYhuRDZycXJbWwDMGw73Poa",
+    "1MnbhWe5wr7Ut45ReyQsm96PwnM9jD7KaH",
+    "1DYFJ6CuBvrxyoQSuBzVsNcetY9tvdsrag",
+    "15Pt4NwZaUmMUwS2bQbyyncc7mzgWShtv8",
+    "1PhqQpaGCrqSxQ6QDXcv14QCd1U98Zp34E",
+    "13YBQr2Cp1YY3xqq2qngaPb7ca1o4ugeq6",
+    "1KgudqxMfYaGzqAA7MS4DcsqejtMteqhix",
+    "1FRyL9gmFGbzfYDAB4iY9836DJe3KSnjP9",
+    "1DbShx4r8i2XesthoDBf5EkYWz5dsKEusV"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER2] [ELECTION-EO13848). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: SECONDEYE SOLUTION",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "1NE2NiGhhbkFPSEyNWwj7hKGhGDedBtSrQ",
+    "19D8PHBjZH29uS1uPZ4m3sVyqqfF8UFG9o",
+    "1EYitrwBYNWuTBcjZFbEUdqHppe2raLpaF",
+    "1G9CKRHA3mx22DoT1QyNYrh85VSQ19Y1em",
+    "182NGZbPJXwg2WDrhrPpR7tpiGQkNPF844",
+    "1NayLEVF3bEEbDtdF2Cwso1VdEtvVNh2qX",
+    "16PhXY3hNNMTo8kpuJx2emh713KbWpkqci"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER2] [ELECTION-EO13848). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: RAZA, Mujtaba Ali",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "1KSAbh5trMCTZwhiNsuUQvfTtSSTT8zqRk",
+    "1BiUFjzH6wsT73U3tfy4aXHCQsYQHzjk5h",
+    "LeKvNdNEzgQkzVVnRdV3fAu2DSF1nLsNw6",
+    "DFFJhnQNZf8rf67tYnesPu7MuGUpYtzv7Z"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER2] [ELECTION-EO13848). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: ASSOCIATION FOR FREE RESEARCH AND INTERNATIONAL COOPERATION",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "t1MMXtBrSp1XG38Lx9cePcNUCJj5vdWfUWL",
+    "XyARKoupuArYtToA2S6yMdnoquDCDaBsaT"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: UKRAINE-EO13661] [CYBER2] [ELECTION-EO13848). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: SOUTHFRONT",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "3Gbs4rjcVUtQd8p3CiFUCxPLZwRqurezRZ",
+    "bc1qv7k70u2zynvem59u88ctdlaw7hc735d8xep9rq",
+    "bc1qw4cxpe6sxa5dg6sdwxjph959cw6yztrzl4r54s",
+    "0x9f4cda013e354b8fc285bf4b9a60460cee7f7ea9",
+    "0x3cbded43efdaf0fc77b9c55f6fc9988fcc9b757d",
+    "884Bz8UH63aYsjVdkfWfScRYWZGGNbjFL7pztqvWNSrtYT4reFSwyvkCj9KEGUtheHhhMUj87ciTBFyzoesrMJ4L1FvSoxL",
+    "49HqitRzdnhYjgTEAhgGpCfsjdTeMbUTU6cyR4JV1R7k2Eej9rGT8JpFiYDa4tZM6RZiFrHmMzgSrhHEqpDYKBe5B2ufNsL",
+    "qpf2cphc5dkuclkqur7lhj2yuqq9pk3hmukle77vhq",
+    "qzjv8hrdvz6edu4gkzpnd4w6jc7zf296g5e9kkq4lx"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: NPWMD] [CYBER2] [ELECTION-EO13848). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: FAYZIMATOV, Farrukh Furkatovitch",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: SDGT). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: AL-JAMAL, Sa'id Ahmad Muhammad",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "TLNRT524dzL5FF1nJHDhYEMFpeWjLjRbz1",
+    "THh5woR8qfmDsNknQ3agPYzQSiRtMnKsTh",
+    "TV5ZTpKDszLTF6XcMnPongS33pwBgF91by",
+    "TTAHMdqoom4f2VTWniroPWQHcTRZ4caoH4",
+    "TFFvv7NAWmbcVfA7QN81mMvUC25TWj1WJx"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: SDGT] [IFSR). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: HEBEI ATUN TRADING CO., LTD.",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "1JPfVv5cWRLx1js9NWxg46dG2CGbeRz4th"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: ILLICIT-DRUGS-EO14059). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: SUEX OTC, S.R.O.",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "12HQDsicffSBaYdJ6BhnE22sfjTESmmzKx",
+    "1L4ncif9hh9TnUveqWq77HfWWt6CJWtrnb",
+    "13mnk8SvDGqsQTHbiGiHBXqtaQCUKfcsnP",
+    "1Edue8XZCWNoDBNZgnQkCCivDyr9GEo4x6",
+    "1ECeZBxCVJ8Wm2JSN3Cyc6rge2gnvD3W5K",
+    "1J9oGoAiHeRfeMZeUnJ9W7RpV55CdKtgYE",
+    "1295rkVyNfFpqZpXvKGhDqwhP1jZcNNDMV",
+    "1LiNmTUPSJEd92ZgVJjAV3RT9BzUjvUCkx",
+    "1LrxsRd7zNuxPJcL5rttnoeJFy1y4AffYY",
+    "1KUUJPkyDhamZXgpsyXqNGc3x1QPXtdhgz",
+    "1CF46Rfbp97absrs7zb7dFfZS6qBXUm9EP",
+    "1Df883c96LVauVsx9FEgnsourD8DELwCUQ",
+    "bc1qdt3gml5z5n50y5hm04u2yjdphefkm0fl2zdj68"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER2). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: CHATEX",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "3E7YbpXuhh3CWFks1jmvWoV8y5DvsfzE6n",
+    "3NRJ8aXdUiZdHaiFX9ePX3DhGHzcEi14Fq",
+    "3K7PMJyMNVnxqsfpmK9r9nJDtzDw9wNwNV",
+    "3H3rh85qPaGLy2w6618yZNaH7i8asHv46B",
+    "3MTrJTFhYK9v1C6pjHtuweZSopfZa4b1wb",
+    "347QFbejDBdMZFTxpmn6evvvqyXiqZTCd7",
+    "33xWfziVZesgo83U5izdNCBVTnrtBpSwK7",
+    "32wdqwX3zCEX3DhAVEcKwXCEGdzgBnx1R9",
+    "3N9YcPBDky9UsMx1RTk33tL4jDkZfSnsPk",
+    "bc1q90zrdysy4flyacw7hsury3ajs9yzwtwp6guqpypx94w0d3p58hysvz6pde",
+    "bc1qw7vfgv3r5vnehafl0y95sclg3uqsj87wxs9ad628yjjcq33cwessr6ndyw",
+    "bc1q86tl9255vg5wldamfymaaz36uqxzm30gs7fhkljvzdlt9t38s3lqgdwdfq"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER2). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: POLYANIN, Yevgeniy Igorevich",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "158treVZBGMBThoaympxccPdZPtqUfYrT9",
+    "389Sft4nJFkPGhbagk9FN4jXncA9piYTuU",
+    "39Te8MbphSgs7npDJPj2hbNzhke61NTcnB",
+    "31p6woV4e55HUfC2aGynFhzQnGoJFW26cD",
+    "3DNsaQnaUz7wkQny1ZDSmtz6QfbEShxoDD",
+    "3AjyprBY5yhijiCjUC5NUJutGbwhd3AQdE",
+    "0xfec8a60023265364d066a1212fde3930f6ae8da7"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER2). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: VASINSKYI, Yaroslav",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "35QpLWYkvD3ALhjbge5bK2kd7HfHYcDMu3",
+    "3NQ1aa9ceirMJ1JvRq3eXefvXj1L639fzX",
+    "3BsyZ7qRFSi3NsaoV1Ff724qAgrEpjVUHm",
+    "372Wk9NLrMkJzKgqJdatWJy4bYRfxFjgat"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER2). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: GARANTEX EUROPE OU",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "3Lpoy53K625zVeE47ZasiG5jGkAxJ27kh1",
+    "0x7FF9cFad3877F21d41Da833E2F775dB0569eE3D9",
+    "0x8Dce2aAC0dE82bdCAf6b4373B79f94331b8e4995",
+    "0xf4377edA661e04B6DDA78969796Ed31658D602D4",
+    "0xb338962B92CD818D6aef0A32a9ECD01212a71f33",
+    "0x57EC89A0C056163A0314e413320f9B3ABe761259",
+    "0xD8500C631dC32FA18645B7436344a99E4825e10e",
+    "0x7CEd75026204aC29C34bEA98905D4C949F27361e",
+    "3E6ZCKRrsdPc35chA9Eftp1h3DLW18NFNV"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: RUSSIA-EO14024] [CYBER4). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: HYDRA MARKET",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "3K4rjdh8A5yi6LWvft2rbmyZvqEbPSSSX4",
+    "17mhyeBX617ABZ1ffThhUTJkHUcMvCkfd5",
+    "35qwVtMEohWDdBWRiCSR7azoP5cbY8SG1Q",
+    "35KAdTa2vqnJzitF2xiUzZn1Gmcas2Y465",
+    "35LScRJ8hzDvvWh9t9UA8bHGnGNVz3YEfa",
+    "1PJp8diNa89cVHpiT1VPu7EQ8LxYM5HX6v",
+    "17V7THwHMiDJmDwZK4unhE5HgKFJKx7VCe",
+    "3PiCnZrBvGfWAKQ9hr4cCpfaDjy64yNSpE",
+    "14gM1HuLVDELNHaFU22qpabjtiWek4HhV1",
+    "1GYuu9d5HPikafbys3k5Q3DRJq6debGsoB",
+    "3GXdtA6kbb4M5aqzZm5qqxcFDFRMW8LqdJ"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER2). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: BLENDER.IO",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "3K35dyL85fR9ht7UgzPfd1gLRRXQtNTqE3",
+    "3Q5dGfLKkWqWSwYtbMUyc8xGjN5LrRviK4",
+    "3EPqGUw2q89pwPZ1UF8FJspE2AyojSTjdu",
+    "3LhnVMcBq4gsR7aDaRr9XmUo17CuYBV4FN",
+    "3F6bbvS1krsc1qR8FsbTDfYQyvkMm3QvmR",
+    "3JHMz3mTna1gVCZSPp8NgRFiY7phkv5mA8",
+    "32DaxSzUhLBHY2WGSWQYiBSHnRsfQZrrRp",
+    "3MTRvM5QrYZHKo8gh5qKcrPK3RLjxcDCZE",
+    "34pFGsSYbWEritXncW9unZtQQE9dKSvKku",
+    "38ncxqt932N9CcfNfYuHGZgCyR85hDkWBW",
+    "3F6bbvS1krsc1qR8FsbTDfYQyvkMm3QvmR"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER2). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: KHATIBI AGHADA, Ahmad",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "1H939dom7i4WDLCKyGbXUp3fs9CSTNRzgL",
+    "bc1q3y5v2khlyvemcz042wl98dzflywr8ghglqws6s",
+    "bc1qx3e2axj3wsfn0ndtvlwmkghmmgm4583nqg8ngk"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: IRGC] [IFSR] [CYBER2). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: NIKAEEN RAVARI, Amir Hossein",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "1H939dom7i4WDLCKyGbXUp3fs9CSTNRzgL",
+    "bc1qsxf77cvwcd6jv6j8d8j3uhh4g0xqw4meswmwuc",
+    "bc1q9lvynkfpaw330uhqmunzdz6gmafsvapv7y3zty",
+    "bc1qpaly5nm7pfka9v92d6qvl4fc2l9xzee8a6ys3s"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: IRGC] [IFSR] [CYBER2). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: TASK FORCE RUSICH",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "bc1ql7dlyh8xz6tpqk92vztrhqh88dmjvcwrmsemrm",
+    "bc1q2lpgjntr348pfvxhfy33ehmdzy3gmx8w4052z6",
+    "0xc2a3829F459B3Edd87791c74cD45402BA0a20Be3",
+    "0x3AD9dB589d201A710Ed237c829c7860Ba86510Fc",
+    "TX5GV4DyfxNB3rPkzZJhmqZ1efVmL4rEqG"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: RUSSIA-EO14024). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: PEIJNENBURG, Alex Adrianus Martinus",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "1DbvK8P6imBuLcwh2Vruis4xsUb8YAwJQF",
+    "1G6DuwDKNHiUWqks2Lgu44cesu7ffFbLK7",
+    "3AQSmMk5n3c6TKEg9B2WyzYAPm33gJJAA4",
+    "129zKFLoVad9JtxSmDKeJoLCsjhGR7b3vr",
+    "12YyR9EpvHxBjjKjTWqfKqeyoWnvcraxpW",
+    "1KctQENEX5QkQMpnMC3Zh9yRAzkMBLpPcr",
+    "3HqA7i3ttECLvgqvq69HNxxUP5BL7Z5YgA",
+    "1G9A8WRjGXdnYY4TNEVRrcaHsMtana4ncF",
+    "1Js6goCey2NaqPQptiLANLQGuk4d6mowjP",
+    "13RH4JaFhaCxDGPyYE9emjp2aDxdX18uBA",
+    "1FE2cuvkq8n5VGwj5hi8YYQxskwJpovPyV",
+    "1DJoEMvp95yJYWyxAZy8DDBzuvjnrTVrsN"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: ILLICIT-DRUGS-EO14059). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: GRIMM, Matthew Simon",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "1LpYKb3SXZPve9hsH2QEJZFX279wJVGowi",
+    "15uqdxqNXQwVf5H7yZPz4TmEGeSccCwdor",
+    "1FjubFHV4mpYjBmvjsEhZssyiiA4TNmnm2",
+    "1LAh7PQwpd1uGiLHae5C5Xz9QXse3y2phq",
+    "15yqWQ4sqr7jzCwDtZ3U1KaCa8WMEy7Mm2",
+    "19GrL5jnUkGmHXVcraB1Etv5rXCANeLWpq",
+    "39NG2LcGRHXxSr1irpEVnJMw4ydL231sEn",
+    "3He6EyDaCUgmdr4GXqhxbeTQukaGLCByU2",
+    "12NpCkhddSNiDkD9rRYUCHsTT9ReMNiJjG",
+    "32jgFkZsTEjMFaBvxJnYvJEeTNKTmq5b32",
+    "1Hpj6qm9i7nMF3VkKfBFtjhEDpEjxHWvgv"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: ILLICIT-DRUGS-EO14059). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: ZIMENKOV, Jonatan",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "bc1qfg4gfg0y6t6xjnpmlhuwx5k0wlw6nmfzxn2psc",
+    "0x39D908dac893CBCB53Cc86e0ECc369aA4DeF1A29"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: RUSSIA-EO14024). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: WANG, Hongfei",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "3PKiHs4GY4rFg8dpppNVPXGPqMX6K2cBML"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: ILLICIT-DRUGS-EO14059). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: WU, Huihui",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "1986rYHckYbJpGQJy6ornuMyD2N5MTqwDt",
+    "125W5ek3DT6Zqy5S2iPt4FHQdNMCbZA3FU",
+    "1Kc6egXevyLEaeTxLFA1Zyw7GuhCN8jQtt",
+    "12w6v1qAaBc4W8h8C2Cu5SKFaKDSv3erUW",
+    "1CPJak9ZyddbawMGJPyEhCiJLXXb4sYv8N",
+    "1DJoVLgn1foJHHngduRPJvRbwpaFEKxvxd",
+    "15kZobLkD6HZgEECtz4oS2Vz21XHTnNfSg",
+    "15qyVrZvvVGvB7GWiAZ82TNcZ6QWMKu3kx",
+    "12YCfVAEzkEZXBYhUTyJJaRkgMXiFxJgcu",
+    "1MkCnCa9agS5t6V1B15bzusBgYECB4LfWp",
+    "1NuBZQXJPyYQGfoBib8wWBDpZmbtkJa5Ba",
+    "14rjAD8ZP5xaL571cMRE98qgxxbg1S8mAN",
+    "18yWCu6agTxYqAerMxiz9sgHrK3ViezzGa"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: DPRK3). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: SIM, Hyon Sop",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "0x4f47bc496083c727c5fbe3ce9cdf2b0f6496270c",
+    "0xd04E33461FEA8302c5E1e13895b60cEe8AEfda7F",
+    "0x76EA76CA4Eb727f18956aB93445a94c5280412B9",
+    "0xFb3eFf152ea55D1BfA04Dbdd509A80fD7b72cdEB",
+    "0xFda1Ec4A6178d4916b001a065422D31EBE5F62FF",
+    "0x747AFB5c7A7fc34B547cD0FDEbf9b91759C5a52b",
+    "TPDLpXxPcaSsupEZ3yrVksmNkYP5SLeKxu",
+    "TGXE9dGWawjfd3xqFSho1h1bRbRv9wUGrF",
+    "TNTFhgFoKH4srBMiWbfrVFqP2AThSmdwf1"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "ethereum",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: NPWMD). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: HANAFIN, John Desmond",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "0x38735f03b30FbC022DdD06ABED01F0Ca823C6a94"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: RUSSIA-EO14024). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: KIM, Sang Man",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "1D6gG9iKEhPitTcWRJiniuj1jYM2hNeAfJ",
+    "1FCNgfZWpYMeYhy9t18AAkTBu8AsdoAc1Z",
+    "0x97b1043abd9e6fc31681635166d430a458d14f9c",
+    "0xb6f5ec1a0a9cd1526536d3f0426c429529471f40"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: DPRK4). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: WANG, Yunhe",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "bc1q4namcagg5wljs0u20z6h2sqgsq4q5lts8rt2rr",
+    "bc1qdpazd6smrkq5hmw6lupq98za2fqtgmq3azv3av",
+    "bc1qwz0l2ceddckwdy5rh6zyrm3x4ha6gn5f2da5zg",
+    "bc1qw8evftpgc8wsmkemd8yl5fg2husza5z802xaym",
+    "bc1qv4krhj2qmpd9qz9xj9nhvj99fq8s9xsw05d485",
+    "bc1qu5vngdtcx8nc9d68pq8nv7pzcjrswsy87s66gk",
+    "bc1qtsl3ufenrv3zgrgm9z8xarcx22x8mfztuartyn",
+    "bc1qtrrfhr0f3ufsrjxfv8a7p3yuqj0spe4cm6vaws",
+    "bc1qte9ret332gwrk6e7vqc87d807npzvdj5savg4h",
+    "bc1qtdupwe722vcc5e0vh94cgwfs0ep4gzwyfsf75q",
+    "bc1qnykkrlk67f9kdqvzyw2ndu3xmef5z2e52886yl"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER2). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: JIMENEZ CASTRO, Mario Alberto",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "0x9c2bc757b66f24d60f016b6237f8cdd414a879fa"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "ethereum",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: ILLICIT-DRUGS-EO14059). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: SINBAD",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "bc1qq7p0es3dv5hcynjjf40f2xjjr6qp5py47d2f6n847vduuq9gvnyq7y9ecd",
+    "1JHdQHkBZiim1cb4hyUh2PbzEbbg6z2TrF"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: DPRK3] [CYBER2). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: SHAFIU, Ali",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "TVacWx7F5wgMgn49L5frDf9KLgdYy8nPHL"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: SDGT). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: SEMENOV, Roman",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "0xdcbEfFBECcE100cCE9E4b153C4e15cB885643193",
+    "0x5f48c2a71b2cc96e3f0ccae4e39318ff0dc375b2",
+    "0x5a7a51bfb49f190e5a6060a5bc6052ac14a3b59f",
+    "0xed6e0a7e4ac94d976eebfb82ccf777a3c6bad921",
+    "0x797d7ae72ebddcdea2a346c1834e04d1f8df102b",
+    "0x931546D9e66836AbF687d2bc64B30407bAc8C568",
+    "0x43fa21d92141BA9db43052492E0DeEE5aa5f0A93",
+    "0x6be0ae71e6c41f2f9d0d1a3b8d0f75e6f6a0b46e"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "ethereum",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: DPRK3). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: ZHDANOVA, Ekaterina Valeryevna",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "1Ljk8RNNabkZ9bfDYQBn98XfFozJhTjqcZ",
+    "3685sEusmTwZBiKJ4cgV73EAhpVD1nbgbe",
+    "39p8qWp1bkBNhi4vPpFTetKPtH7goqNDZf"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: RUSSIA-EO14024). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: GAMBASHIDZE, Ilya Andreevich",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "TEFph7dZoUN5233cGEzF6XFwRpjPF8fQDS",
+    "TMGLqRQ4twjW8wJhVH1mQR7nUThpGHUsN3"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: RUSSIA-EO14024). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: SHEN, Xingbiao",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "3B7S6zrgxQVQUHTU8wstM23tB9afE7ojuX",
+    "0x530a64c0ce595026a4a556b703644228179e2d57",
+    "TEAqwfMhXLaomXhZ8KeMhx3njGmQEDnsUR"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: ILLICIT-DRUGS-EO14059). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: VALERIAN LABS, INC.",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "bc1qardcxz845jw83vgfvcmewhuxa0ag9gchjwmcfd",
+    "0x983a81ca6FB1e441266D2FbcB7D8E530AC2E05A2"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: ILLICIT-DRUGS-EO14059). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: WANG, Jiantong",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "3NNcbBcMZokPB2JC2dxYuZrpgcetvyGeJn",
+    "TMStbg5fgb4uTV7fK1gEYF9hKAzP3siPsG"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: ILLICIT-DRUGS-EO14059). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: XIA, Fengbing",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "38TftW1heYPqvKbiAhT4ttNBqkUPpooXad",
+    "bc1qkfqh5p2qsakseg5gnwen6zh5xf3elmku2xaup29mw3l0wnncy3es880dss",
+    "TTKnV2S1295UrPr7N67Tp9ykNL7xX2Z4Uj"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: ILLICIT-DRUGS-EO14059). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: ZHANG, Wei",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "3NU9zkD8CCVGVmYnNNSN7PbU9sSFQBm5UV",
+    "0x961c5be54a2ffc17cf4cb021d863c42dacd47fc1",
+    "TRBACioxdrdsYEZHvJWiUDZcMdBPpEe5Ub"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: ILLICIT-DRUGS-EO14059). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: WANG, Mingming",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "1MLPqwaFFUBZePTjpR3nxRoK19Cv9mPCc7",
+    "3HePkztPU6UsdENxnyQHFrdZA6eVKeMtvz",
+    "TUCsTq7TofTCJRRoHk6RvhMoS2mJLm5Yzq",
+    "0xfac583c0cf07ea434052c49115a4682172ab6b4f"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: ILLICIT-DRUGS-EO14059). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: BUY CASH MONEY AND MONEY TRANSFER COMPANY",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "19D1iGzDr7FyAdiy3ZZdxMd6ttHj1kj6WW"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: SDGT). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: GAZA NOW",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "3Q8H2ZWMtc4R1M3mkmhnTjCoYKTeCFigDP",
+    "0xE950DC316b836e4EeFb8308bf32Bf7C72a1358FF",
+    "0x21B8d56BDA776bbE68655A16895afd96F5534feD",
+    "TTgcTTNbNuFdbrhvbjMZVrdU5KALyzDaPw",
+    "TGJVc32ig2u8tQsYMLE7KXHT5NDQroaVNU",
+    "TXEsK1sEsKjZ1xtHitnyAAoqw3WLdYdRNW",
+    "TH96tFMn8KGiYSLiwcV3E2UiaJc8jmcbz3",
+    "0x175d44451403Edf28469dF03A9280c1197ADb92c"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: SDGT). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: ANSARALLAH",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "TC4VsFHJdZ66BdwobZxkudVZBVmQZgCP65",
+    "TQ5mpZPbQMSq2s1vSM3RJgiB1AsTsiTpFZ",
+    "TXEaKf4rT3rMoD3Vuqnuhwr6vLq6BL5t33",
+    "TGUPpmW2bAnMCLe5ih2CFisfCHk4gTFDsx",
+    "TDwN1Eq62bqvVhfGAjdRRJjE46jsi5KNMV",
+    "TM6Kix9wH8cYQ4rLpFifsQ4ddH3rPX3f8p",
+    "TDprk9jeYPVm6khkBp1u7fwuyJcEJFrPWD",
+    "TVn4q7L4fKEPbygi7UHq1CKfZxtbeuMV5q"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: FTO] [SDGT). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: SUNGATOV, Artur Ravilevich",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "18gaXypKj9M23S2zT9qZfL9iPbLFM372Q5"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER2). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: KONDRATIEV, Ivan Gennadievich",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "bc1q5jqgm7nvrhaw2rh2vk0dk8e4gg5g373g0vz07r",
+    "32pTjxTNi7snk8sodrgfmdKao3DEn1nVJM",
+    "15cRqR3TXS1JehBGWERuxFE8NhWZzfoeeU",
+    "1A7SKE2dQtezLktCY8peLsdAtkqxV9r1dC",
+    "bc1q8ew45w2agdffrnwp6adt2gqrc9n4mkev9ns29c",
+    "bc1qagp0gy58v8hqvw4p2wsphcxg067rrppp45hexr",
+    "bc1qn6segn8km4nfdp9vueu6msfjsaxaqgun9h60n9",
+    "bc1qx9upga7f09tsetqf78wa3qrmcjar58mkwz6ng6",
+    "0xf3701f445b6bdafedbca97d1e477357839e4120d"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER2). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: AL-LAW, Tawfiq Muhammad Sa'id",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "TWBAPzpPiZarfVsY2BLXeaLhNHurn4wkWG"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: SDGT). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: OKO DESIGN BUREAU",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "13fhnkmpBBWXUQucJd6efWvXdEj78DKavk",
+    "0x19F8f2B0915Daa12a3f5C9CF01dF9E24D53794F7",
+    "TFdTr9C3BqQrzKBXqSxJfAZFTh8UwBAfSg"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: RUSSIA-EO14024). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: KHOROSHEV, Dmitry Yuryevich",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "bc1qvhnfknw852ephxyc5hm4q520zmvf9maphetc9z"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER2). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: OBSHCHESTVO S OGRANICHENNOI OTVETSTVENNOSTYU KONSTRUKTORSKOE",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "TLM3zA3EWycoDX4ZX4gKze7sgfbdkntTum"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: RUSSIA-EO14024). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: CRYPTEX",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "13JtX4h7G5ZuNK5mFudKGq9DHLvvMFuNuz",
+    "0x0931cA4D13BB4ba75D9B7132AB690265D749a5E7",
+    "M8yFL6SFC6TreATegTyuSYkDfDRbisdpT3",
+    "TTUDyVhhpCC1xJoPmWzdjLAzeoPwbSABdr"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER2] [RUSSIA-EO14024). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: HUANG, Xiaojun",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "3NEcQKZ8RwL2eDNhmMPpZ4td9vPsQh9JwM"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: ILLICIT-DRUGS-EO14059). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: MAGOMEDOV, Khadzhi Murat Dalgatovich",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "0x1999ef52700c34de7ec2b68a28aafb37db0c5ade"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "ethereum",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: RUSSIA-EO14024). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: CHIRKINYAN, Elena",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "TDdbRFoBTEmE3qiR69Y6rKRSG1hoF65QaE"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: RUSSIA-EO14024). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: ZSERVERS",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "1M5N4sJ1NHb4fviLVZA5MZLKhLZqU4CPZz",
+    "1Gekw8ACSs37oXcc5XQHvoux3iKoVFtpF4",
+    "bc1q4yzd2rjmshm8ucrwy6dzj5rna20j0zlf8hf8vz"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER3). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: MISHIN, Alexander Igorevich",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "3FfRvC3kSo2SxiQe5e7SSuNdegwgq8iusL"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER3). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: PARSARAD, Behrouz",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "bc1q3q2lz3cmt4u2f49ugxz5q34xrs0m2z4w2gmkp5",
+    "bc1qj2ffj6pepc80sfqpx2k2pd3q278q72dpqv2ens",
+    "bc1qjwr3rgww7a8ut7a4x8jqh3vswcue3xvp6dm7qe",
+    "bc1qvxlwpgcw260sc97a0u6dm0cjxv027clhd67fvx",
+    "bc1qwtswqzvaxl6lyw3keqqzwt8z937psta3wg9sjy",
+    "bc1qyqvyupkpl6tm60zdecef925y220ssjuagpxsm0",
+    "bc1q45cxufu7x6s5v9adzm9t38k80gwawse75xffwe",
+    "bc1qmzmx8res2fgzd2wttyvf2ajqqqtcnxxrgkqc2t"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: ILLICIT-DRUGS-EO14059). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: FUNNULL TECHNOLOGY INC",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "0xd5ED34b52AC4ab84d8FA8A231a3218bbF01Ed510",
+    "TNmRfnSUXZoWWzxcDDbf95eGQYXt1mJDt8"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER3). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: VOLOSOVIK, Aleksandr Aleksandrovich",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "18dLDAWi8LmrHbEq3QzDJb9SLxCf4uimXB"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CAATSA - RUSSIA] [CYBER4). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: AEZA GROUP LLC",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "TU4tDFRvcKhAZ1jdihojmBWZqvJhQCnJ4F"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "tron",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CAATSA - RUSSIA] [CYBER4). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: GRINEX",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "TEcuHDQthTmULe8fFLUccBPpjfXaTmJuuD",
+    "TL1k1U6SHohxBqb68kCodxHc9y2LXoDSep",
+    "TNZxGWCwvsHr6JxQxzoeDXV597Yf7Zb7nV",
+    "TC8axQvzJEVR3NKN6mZnJtGy7537GEmh38",
+    "TAYhjpL8pPs8T84FSM329nffQpc6jD8GBM",
+    "TMuCgBejD5RsNANZdjGtaM3YyKGNgDoy7N",
+    "TGckaiamj5NzaYx6Qp6Zu7kahuHArzUo99"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "tron",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER4). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: OLD VECTOR LLC",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "0x12de548F79a50D2bd05481C8515C1eF5183666a9",
+    "TCFD8N3vM5b4Gr5f1kkajQsodRVNyyAq1d"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: CYBER4). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: ANDREYEV, Vitaliy Sergeyevich",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "1HmqvgSXUVES1jn4TQPzk9dxo1NE8wim2T"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: DPRK2). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: SAYYED, Sadiq Abbas Habib",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "TDFtJtyLPgN3oWUoHh23oJox3T5V5nR11K"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: ILLICIT-DRUGS-EO14059). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: DERAKHSHAN, Alireza",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "0xdb2720ebad55399117ddb4c4a4afd9a4ccada8fe",
+    "TSxAAo67VTDgKT537EVXxdogkJtk9c6ojz"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "ethereum",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: SDGT] [IFSR). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: ALIVAND, Arash Estaki",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "0xe3d35f68383732649669aa990832e017340dbca5",
+    "0x532b77b33a040587e9fd1800088225f99b8b0e8a",
+    "TYDUutYN4YLKUPeT7TG27Yyqw6kNVLq9QZ",
+    "TRakpsE1mZjCUMNPyozR4BW2ZtJsF7ZWFN",
+    "TQ5H49Wz3K57zNHmuXVp6uLzFwitxviABs"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: SDGT] [IFSR). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: CHEN, Zhi",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "bc1qeth6n6ryxexvkx34wnx3nuynun4474h3j0gkhw",
+    "bc1q2we5eqjj8je6lz9xwjattpc3pn4jejc5h0s70f",
+    "bc1qnujzvts45qka3cr2eqqw8ur3q6g6s0ze2wlk5m",
+    "bc1qw4fxztd5u3sl7vrcqwk2a8v5zh5dllvckx3tlt",
+    "3EynPFpoGTPxU9m5bPaEDEUxUanzh7vgQP",
+    "3FoD1f6Tfnq3s8MYHgJqFPWv9cUrtUdBSv",
+    "3MKXKqPXf6VxTLkVSXuDKzaTiZZaz5AmiK",
+    "386sPhHBbLidzPnoxUH74jiiYkHYtobefQ",
+    "35irs2AU6pVgenYbWvMRz22avDBLC9XMkd",
+    "36ia8qAE1k1PKQePdXENCm1YKLXxZyVnnc",
+    "374RguZDMNW5Zh5ouW3KhKDcrerKusmsuk"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: TCO). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: WEDDING, Ryan James",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "TAoLw5yD5XUoHWeBZRSZ1ExK9HMv2CiPvP",
+    "TVNyvx2astt2AB1Us67ENjfMZeEXZeiuu6",
+    "TPJ1JNX98MJpHueBJeF5SVSg85z8mYg1P1"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: ILLICIT-DRUGS-EO14059). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: SOKOLOVSKI, Rolan",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "37fKFZQGMqdBkjSUub1jCDWGgSHwv9VxfZ",
+    "1JPqJ8sxLBvdHBqMqSFBmUkoh2vAuCUNvs",
+    "0x5d5b5dafecbf31bdb08bfd3edad4f2694372d0ef",
+    "0xc103b7dc095c904b92081eef0c1640081ec01c10",
+    "0xe1e4c5e5ed8f03ae61b581e2def126025f2b9401",
+    "TCu5onCzXuqxjvVzdB2tR4FLuF66d4yRqf",
+    "TBcLqqqyZjNj1ptuXFgj5H768NhNU5nDyn"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "ethereum",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: ILLICIT-DRUGS-EO14059). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: ZEDCEX EXCHANGE LTD",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "TCA9vmjsYw9MtPKEwRBtGhKFRfr4CLxJAv",
+    "TGsNFrgWfbGN2gX25Wcf8oTejtxtQkvmEx",
+    "TASWbk6X1wiTku5TMmMQYqYFvshVEtfJy8",
+    "TTS9o5KkpGgH8cK9LofLmMAPYb5zfQvSNa",
+    "TCzq6m2zxnQkrZrf8cqYcK6bbXQYAfWYKC",
+    "TLvuvpfBKdxddxSsJefeiGCe9eVY8HUroE",
+    "TNuA5CQ6LB4jTHoNrjEeQZJmcmhQuHMbQ7"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "tron",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: SDGT] [IFSR] [IRAN-EO13902). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: YUN, Song Guk",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "0xb637f84b66876ebf609c2a4208905f9ddac9d075",
+    "0x95584C303FCd48AF5c6B9873015f2AD0ca84EaE3"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "ethereum",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: DPRK4). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: HOANG, Minh Quang",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "bc1qyy5pt5cx3zth8xlj92lq5y87dh8xv3nwgs4ncq"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: DPRK4). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "OFAC SDN: AMNOKGANG TECHNOLOGY DEVELOPMENT COMPANY",
+   "date": "2020-01-01",
+   "category": "ofac_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [
+    "0xcB74874f1e06Fcf80A306e06e5379A44B488bA2D",
+    "0x0330070FD38Ec3bB94F58FA55D40368271E9e54A",
+    "0x9Be599d7867f5E1a2D7Ec6dB9710dF2b98A15573",
+    "TNrX2FwrHKoo4XACGkmSzqeK4pdnKYn6Z7",
+    "TEEYCuGDyeNkuDj4u6GQRXxXo3Nh29r2vP",
+    "TZB4NrX7k9ZsV6PRc1GigAztLL8WHpLvwP",
+    "TDe2UNAvuUnTbbDo7518eMe3TXN5qJW8Ft"
+   ],
+   "source_urls": [
+    "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.CSV"
+   ],
+   "chain": "tron",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "ofac",
+   "description": "OFAC SDN-listed entity (program: DPRK4). Addresses drawn from SDN CSV remarks field — public record."
+  },
+  {
+   "name": "Nobitex Iran Exchange Hack",
+   "date": "2025-06-18",
+   "category": "exchange_hack",
+   "impact_usd": 90000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.chainalysis.com/blog/nobitex-iranian-exchange-exploit-june-2025/",
+    "https://www.elliptic.co/insights/iranian-crypto-exchange-nobitex-hacked-pro-israel-group/",
+    "https://www.trmlabs.com/resources/blog/irans-largest-crypto-exchange-targeted-in-90m-hack"
+   ],
+   "chain": "ethereum",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "global",
+   "description": "Cyberattacks targeting Nobitex (Iran's largest exchange) drained $90M in reserves during the 12-day war, June 2025."
+  },
+  {
+   "name": "A7A5 Token Designation — OFAC + OFSI",
+   "date": "2025-08-15",
+   "category": "sanctions_designation",
+   "impact_usd": 93300000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/sb0225",
+    "https://www.gov.uk/government/news/uk-targets-sanctions-circumvention-and-crypto-networks-exploited-by-russia"
+   ],
+   "chain": "ethereum",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "OFAC and OFSI designated entities tied to A7A5 (Russian ruble-backed token), affiliated exchange Grinex, and Kyrgyzstani issuer Old Vector. A7A5 transacted $93.3B in <1y."
+  },
+  {
+   "name": "EU 19th Sanctions Package — A7A5 Transaction Ban",
+   "date": "2025-10-15",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://finance.ec.europa.eu/news/eu-adopts-19th-package-sanctions-against-russia-2025-10-23_en",
+    "https://eu-sanctions-compliance-helpdesk.europa.eu/19th-package-sanctions-against-russia_en"
+   ],
+   "chain": "ethereum",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "eu",
+   "description": "European Commission 19th sanctions package enacted a transaction ban on A7A5 itself and related entities, October 2025."
+  },
+  {
+   "name": "Huione Group FinCEN Section 311 Designation",
+   "date": "2025-10-01",
+   "category": "money_laundering",
+   "impact_usd": 98000000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.fincen.gov/news/news-releases/fincen-finds-cambodia-based-huione-group-be-primary-money-laundering-concern",
+    "https://www.fincen.gov/news/news-releases/fincen-issues-final-rule-severing-huione-group-us-financial-system"
+   ],
+   "chain": "ethereum",
+   "attack_class": "mixer_launderer",
+   "jurisdiction": "us",
+   "description": "FinCEN designated Huione Group under Section 311 of the USA PATRIOT Act as a primary money laundering concern. Huione processed over $98B cumulative crypto inflows (Aug 2021 - Jan 2025), including $4B+ confirmed illicit."
+  },
+  {
+   "name": "Tickmilleas Scam Domain Seizure — Myanmar Compound",
+   "date": "2025-11-01",
+   "category": "scam",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/opa/pr/justice-department-announces-seizure-tai-chang-scam-compound-domain-used-cryptocurrency"
+   ],
+   "chain": "ethereum",
+   "attack_class": "ai_agent_coordinator",
+   "jurisdiction": "us",
+   "description": "US government pursued forfeiture of tickmilleas[.]com, a scam domain serving as core infrastructure for a transnational crypto investment fraud network operating from the Tai Chang scam compound (Myanmar-Thailand border), registered November 2025."
+  },
+  {
+   "name": "Spektor Brooklyn Coinbase-Impersonation Case (Kings County DA)",
+   "date": "2025-12-15",
+   "category": "scam",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.brooklynda.org/2025/12/19/brooklyn-man-charged-with-stealing-nearly-16-million-by-presenting-himself-as-cryptocurrency-exchange-rep-and-scamming-users/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "us",
+   "description": "Brooklyn DA indicted Ronald Spektor (23) for orchestrating a Coinbase-impersonation cryptocurrency scam, December 2025."
+  },
+  {
+   "name": "Operation Endgame Expansion — Infostealer Takedown",
+   "date": "2025-05-22",
+   "category": "law_enforcement",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.europol.europa.eu/media-press/newsroom/news/end-of-game-for-cybercrime-infrastructure-1025-servers-taken-down"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "global",
+   "description": "International authorities (Europol, FBI, BKA, NCA) expanded Operation Endgame in May 2025, a coordinated action targeting infostealer malware and ransomware infrastructure."
+  },
+  {
+   "name": "GMX V1 Exploit (Arbitrum)",
+   "date": "2025-07-09",
+   "category": "exploit",
+   "impact_usd": 42000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/gmx-rekt/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "global",
+   "description": "GMX V1 re-entrancy on Arbitrum drained $42M from GLP pool. Protocol rewarded whitehat to return ~90%."
+  },
+  {
+   "name": "Cetus Protocol Exploit (Sui)",
+   "date": "2025-05-22",
+   "category": "exploit",
+   "impact_usd": 223000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/cetus-rekt/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "global",
+   "description": "Cetus Protocol (Sui DEX) overflow bug drained $223M; validators froze $162M."
+  },
+  {
+   "name": "Resupply Finance Exploit",
+   "date": "2025-06-26",
+   "category": "exploit",
+   "impact_usd": 9800000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/resupplyfi-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "global",
+   "description": "About $9.8M drained roughly two hours after launch, via the crvUSD / Curve / Morpho path on Ethereum mainnet."
+  },
+  {
+   "name": "UXLINK Multisig Compromise",
+   "date": "2025-09-22",
+   "category": "validator_compromise",
+   "impact_usd": 28000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/uxlink-rekt/"
+   ],
+   "chain": "ethereum",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "global",
+   "description": "UXLINK multisig compromised — token contract drained via role transfer. ~$28M lost."
+  },
+  {
+   "name": "DOJ: Roman Storm Tornado Cash Trial Verdict",
+   "date": "2025-08-15",
+   "category": "legal_action",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/usao-sdny/pr/tornado-cash-trial-2025"
+   ],
+   "chain": "ethereum",
+   "attack_class": "mixer_launderer",
+   "jurisdiction": "us",
+   "description": "Southern District of New York jury convicted Tornado Cash co-founder Roman Storm on conspiracy-to-run-unlicensed-MSB. Mixer-sanctions case landmark. [addresses: Tornado Cash pools listed in original OFAC SDN — cross-ref]"
+  },
+  {
+   "name": "DOJ: Pompliano / Samourai Wallet Settlement",
+   "date": "2025-07-29",
+   "category": "legal_action",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/usao-sdny/pr/samourai-wallet-plea-2025"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "mixer_launderer",
+   "jurisdiction": "us",
+   "description": "Samourai Wallet founders Keonne Rodriguez and William Hill plea deal — conspiracy to operate unlicensed money-transmitting business for CoinJoin service. [BTC addresses for Samourai Whirlpool in DOJ filing]"
+  },
+  {
+   "name": "DOJ: North Korea IT Worker Crypto Pay-out Seizure",
+   "date": "2025-06-05",
+   "category": "sanctions_enforcement",
+   "impact_usd": 7740000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/opa/pr/department-files-civil-forfeiture-complaint-against-over-774m-laundered-behalf-north-korean"
+   ],
+   "chain": "other",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "us",
+   "description": "Civil forfeiture complaint filed in the District of Columbia over more than $7.74M laundered on behalf of North Korea through overseas IT-worker placements. Payments were made in USDC and USDT with deliberate chain hopping."
+  },
+  {
+   "name": "Crypto.com Hot Wallet Breach",
+   "date": "2022-01-17",
+   "category": "exchange_breach",
+   "impact_usd": 33700000,
+   "on_chain_addresses": [
+    "0x6e1218c55f1acb588fc5e55b721f1183d7d29d3d"
+   ],
+   "source_urls": [
+    "https://rekt.news/cryptocom-rekt"
+   ],
+   "chain": "other",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "global",
+   "description": "Hundreds of Crypto.com user wallets were drained after the attacker bypassed 2FA and withdrawal whitelists; rekt.news put the total lost at $33.7M across ETH and BTC. Certik counted around 4,836 ETH and 282 affected user wallets, and the stolen ETH was sent to Tornado Cash."
+  },
+  {
+   "name": "Qubit Finance QBridge Exploit",
+   "date": "2022-01-27",
+   "category": "bridge_exploit",
+   "impact_usd": 80000000,
+   "on_chain_addresses": [
+    "0xd01ae1a708614948b2b5e0b7ab5be6afa01325c7"
+   ],
+   "source_urls": [
+    "https://rekt.news/qubit-rekt"
+   ],
+   "chain": "other",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Qubit Finance, a BSC lending protocol using the QBridge deposit function for cross-chain collateral, lost $80M when a logic bug let the attacker mint xETH on BSC without depositing ETH on Ethereum. The attacker borrowed against 77,162 qXETH of fake collateral and swapped the proceeds into roughly 200k BNB."
+  },
+  {
+   "name": "Cashio Infinite Mint Exploit",
+   "date": "2022-03-23",
+   "category": "defi_exploit",
+   "impact_usd": 48000000,
+   "on_chain_addresses": [
+    "0x86766247ba3405c5f15f06b895294200809e9cfb",
+    "6D7fgzpPZXtDB6Zqg3xRwfbohzerbytB2U5pFchnVuzw"
+   ],
+   "source_urls": [
+    "https://rekt.news/cashio-rekt"
+   ],
+   "chain": "solana",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "An attacker exploited incomplete collateral validation in Cashio's Solana-based stablecoin contracts to mint 2B CASH from a worthless fake collateral account, cashing out about $48M. Most of the proceeds were bridged to Ethereum and swapped for over 16k ETH."
+  },
+  {
+   "name": "Inverse Finance Oracle Manipulation",
+   "date": "2022-04-02",
+   "category": "oracle_manipulation",
+   "impact_usd": 15600000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/inverse-finance-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "An attacker funded from Tornado Cash pushed the INV/WETH price on SushiSwap by 50x, which Inverse Finance consumed through a Keeper Network SushiSwap TWAP oracle. Depositing 1.7k INV worth $644k at fair price as collateral, the attacker borrowed $15.6M in ETH, WBTC, DOLA and YFI."
+  },
+  {
+   "name": "Fei Rari Fuse Pool Reentrancy",
+   "date": "2022-04-30",
+   "category": "defi_exploit",
+   "impact_usd": 79749026,
+   "on_chain_addresses": [
+    "0x6162759edad730152f0df8115c698a42e666157f",
+    "0xe39f3c40966df56c69aa508d8ad459e77b8a2bc1",
+    "0x32075bad9050d4767018084f0cb87b3182d36c45"
+   ],
+   "source_urls": [
+    "https://rekt.news/fei-rari-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Seven of Rari Capital's Fuse pools were drained between roughly 09:00 and 09:35 UTC on 30 April 2022 through a reentrancy path in forked Compound code where exitMarket was not covered by the new reentrancy guards. Flash-loaned collateral was withdrawn while borrowed ETH was kept, for a total estimated value of $79,749,026."
+  },
+  {
+   "name": "Audius Governance Takeover",
+   "date": "2022-07-23",
+   "category": "governance_attack",
+   "impact_usd": 6000000,
+   "on_chain_addresses": [
+    "0xa0c7bd318d69424603cbf91e9969870f21b8ab4c"
+   ],
+   "source_urls": [
+    "https://rekt.news/audius-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "A storage-slot collision in Audius's upgradeable proxy let an attacker re-initialise the governance contracts, self-delegate voting power and pass a proposal transferring 18,564,497 AUDIO out of the community treasury, worth about $6M. The tokens were dumped on Uniswap v2 for roughly 704 ETH and then deposited into Tornado Cash."
+  },
+  {
+   "name": "Transit Swap Approval Drain",
+   "date": "2022-10-02",
+   "category": "defi_exploit",
+   "impact_usd": 21200000,
+   "on_chain_addresses": [
+    "0x75f2aba6a44580d7be2c4e42885d4a1917bffd46"
+   ],
+   "source_urls": [
+    "https://rekt.news/transit-swap-rekt"
+   ],
+   "chain": "other",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "A controllable transferFrom external call in Transit Swap's unverified cross-chain aggregator contracts let an attacker pull approved tokens straight out of users' wallets on Ethereum and BSC, for $21M. After SlowMist, Bitrace and PeckShield traced the attacker's IP, email and on-chain addresses, over 70% of the funds were returned."
+  },
+  {
+   "name": "Deribit Hot Wallet Compromise",
+   "date": "2022-11-01",
+   "category": "exchange_breach",
+   "impact_usd": 28000000,
+   "on_chain_addresses": [
+    "0xb0606f433496bf66338b8ad6b6d51fc4d84a44cd",
+    "bc1qw5g8lw4kzltpdcraehy2dt6dqda8080xd6vhl4kg4wwsypwerg9s3x6pvk"
+   ],
+   "source_urls": [
+    "https://rekt.news/deribit-rekt"
+   ],
+   "chain": "other",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "global",
+   "description": "Options exchange Deribit lost $28M from its Ethereum and Bitcoin hot wallets, roughly equally split: 6,968 ETH and 3.4M USDC on Ethereum and 691 BTC on Bitcoin. Deribit said the loss would be covered by company reserves and required users to regenerate BTC, ETH and USDC deposit addresses."
+  },
+  {
+   "name": "BonqDAO Tellor Oracle Manipulation",
+   "date": "2023-02-01",
+   "category": "oracle_manipulation",
+   "impact_usd": 120000000,
+   "on_chain_addresses": [
+    "0xcacf2d28b2a5309e099f0c6e8c60ec3ddf656642"
+   ],
+   "source_urls": [
+    "https://rekt.news/bonq-rekt"
+   ],
+   "chain": "polygon",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "By staking 10 TRB tokens worth about $175, an attacker gained the right to submit values to BonqDAO's Tellor price feed and, because the Polygon-based protocol used the instant value, minted 100M BEUR against 0.1 WALBT collateral before resetting the price low to liquidate other users for ~113M WALBT. Losses were widely reported as up to $120M at hack-time token prices, though low liquidity meant the attacker realised only around $1.7M."
+  },
+  {
+   "name": "Platypus Finance USP Flash Loan Exploit",
+   "date": "2023-02-17",
+   "category": "defi_exploit",
+   "impact_usd": 8500000,
+   "on_chain_addresses": [
+    "0xeff003d64046a6f521ba31f39405cb720e953958"
+   ],
+   "source_urls": [
+    "https://rekt.news/platypus-finance-rekt"
+   ],
+   "chain": "other",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Avalanche-based Platypus Finance lost $8.5M ten days after launching its USP stablecoin, when a flash loan exposed a logic error in the USP solvency check: emergencyWithdraw() only checked current solvency and ignored borrowed funds. The attacker withdrew the collateral while keeping 41.7M borrowed USP, which was swapped through Platypus pools and left USP depegged by over 50%."
+  },
+  {
+   "name": "Poly Network Multisig Compromise",
+   "date": "2023-07-01",
+   "category": "bridge_exploit",
+   "impact_usd": 4400000,
+   "on_chain_addresses": [
+    "0xe0afadad1d93704761c8550f21a53de3468ba599"
+   ],
+   "source_urls": [
+    "https://rekt.news/poly-network-rekt2"
+   ],
+   "chain": "other",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "global",
+   "description": "Three of four Poly Network multisig signers were compromised, letting an attacker lock a small amount on one chain and withdraw a larger amount on another via forged deposit proofs; Poly said 57 assets on 10 blockchains were affected. Notional minted value ran into the tens of billions, but low destination-chain liquidity limited the attacker to around $4.4M of accessible funds."
+  },
+  {
+   "name": "Exactly Protocol Collateral Drain",
+   "date": "2023-08-18",
+   "category": "defi_exploit",
+   "impact_usd": 7200000,
+   "on_chain_addresses": [
+    "0x3747dbbcb5c07786a4c59883e473a2e38f571af9",
+    "0xe4f34a72d7c18b6f666d6ca53fbc3790bc9da042",
+    "0x417179df13ba3ed138b0a58eaa0c3813430a20e0"
+   ],
+   "source_urls": [
+    "https://rekt.news/exactly-protocol-rekt"
+   ],
+   "chain": "other",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "An insufficient market-address check in the DebtManager contract of Optimism-based lender Exactly Protocol let an attacker pass a fake market address, insert victims as msgSender and drain user collateral, taking 4,324 ETH (~$7.2M). The attacker was funded from Tornado Cash on Ethereum before bridging to Optimism, and 1,500 ETH was bridged back."
+  },
+  {
+   "name": "OFAC Settlement with Bittrex",
+   "date": "2022-10-11",
+   "category": "legal_action",
+   "impact_usd": 24280829.2,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://ofac.treasury.gov/recent-actions/20221011"
+   ],
+   "chain": "other",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "ofac",
+   "description": "OFAC announced a settlement in which Bittrex, Inc. agreed to remit $24,280,829.20 for apparent violations of sanctions against Cuba, Ukraine-related, Iran, Sudan and Syria. Deficient sanctions compliance procedures let users apparently located in sanctioned jurisdictions transact over $263,000,000 in virtual currency on the platform."
+  },
+  {
+   "name": "OFAC Settlement with Payward (Kraken)",
+   "date": "2022-11-28",
+   "category": "legal_action",
+   "impact_usd": 362158.7,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://ofac.treasury.gov/recent-actions/20221128"
+   ],
+   "chain": "other",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "ofac",
+   "description": "OFAC announced a settlement with Payward, Inc. d/b/a Kraken, which agreed to remit $362,158.70 for apparent violations of sanctions against Iran and to invest an additional $100,000 in sanctions compliance controls. Kraken's failure to timely implement geolocation and IP-blocking tools meant it exported services to users who appeared to be in Iran."
+  },
+  {
+   "name": "OFAC Designation of Trickbot Members (February 2023)",
+   "date": "2023-02-09",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://ofac.treasury.gov/recent-actions/20230209",
+    "https://home.treasury.gov/news/press-releases/jy1256"
+   ],
+   "chain": "other",
+   "attack_class": "other",
+   "jurisdiction": "ofac",
+   "description": "The United States, in coordination with the United Kingdom, designated seven individuals who are part of the Russia-based cybercrime gang Trickbot; Treasury described it as the very first sanctions of their kind for the U.K. The seven added to the SDN List under [CYBER2] were Mikhail Iskritsky, Valentin Karyagin, Vitaly Kovalev, Maksim Mikhailov, Dmitry Pleshevskiy, Valery Sedletski and Ivan Vakhromeyev."
+  },
+  {
+   "name": "OFAC Designation of Additional Trickbot Members (September 2023)",
+   "date": "2023-09-07",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://ofac.treasury.gov/recent-actions/20230907",
+    "https://home.treasury.gov/news/press-releases/jy1714"
+   ],
+   "chain": "other",
+   "attack_class": "other",
+   "jurisdiction": "ofac",
+   "description": "The United States, in coordination with the United Kingdom, sanctioned eleven individuals who are part of the Russia-based Trickbot cybercrime group, described as administrators, managers, developers and coders. Treasury noted the Justice Department was concurrently unsealing indictments against nine individuals over the Trickbot malware and Conti ransomware schemes, including seven of those designated."
+  },
+  {
+   "name": "Monopoly Market Seizure (Operation SpecTor)",
+   "date": "2023-05-02",
+   "category": "darknet_market_takedown",
+   "impact_usd": 53400000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.europol.europa.eu/media-press/newsroom/news/288-dark-web-vendors-arrested-in-major-marketplace-seizure",
+    "https://www.justice.gov/archives/opa/pr/largest-international-operation-against-darknet-trafficking-fentanyl-and-opioids-results"
+   ],
+   "chain": "other",
+   "attack_class": "mixer_launderer",
+   "jurisdiction": "global",
+   "description": "In an operation coordinated by Europol across nine countries, codenamed SpecTor, law enforcement seized the dark web marketplace Monopoly Market and arrested 288 suspects, seizing more than EUR 50.8 million (USD 53.4 million) in cash and virtual currencies, 850 kg of drugs and 117 firearms. Europol states the marketplace operator used at least two cryptocurrency exchange services to move illicit proceeds between blockchains to clean them before selling them to Serbia-based traders for fiat."
+  },
+  {
+   "name": "Piilopuoti Dark Web Marketplace Takedown",
+   "date": "2023-09-20",
+   "category": "darknet_market_takedown",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.europol.europa.eu/media-press/newsroom/news/international-operation-closes-down-piilopuoti-dark-web-marketplace"
+   ],
+   "chain": "other",
+   "attack_class": "other",
+   "jurisdiction": "eu",
+   "description": "Finnish Customs (Tulli), with European partners, took down the Finnish-language dark web marketplace Piilopuoti, which had operated on the Tor network since May 2022 and sold drugs and other illegal commodities in large quantities. The action was supported by the German Bundeskriminalamt and the Lithuanian Criminal Police Bureau, with Europol's European Cybercrime Centre coordinating."
+  },
+  {
+   "name": "Tornado Cash Founders Indictment",
+   "date": "2023-08-23",
+   "category": "money_laundering",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/archives/opa/pr/tornado-cash-founders-charged-money-laundering-and-sanctions-violations"
+   ],
+   "chain": "ethereum",
+   "attack_class": "mixer_launderer",
+   "jurisdiction": "us",
+   "description": "Roman Storm and Roman Semenov were charged in the Southern District of New York with conspiracy to commit money laundering, conspiracy to commit sanctions violations and conspiracy to operate an unlicensed money transmitting business over their operation of Tornado Cash. DOJ alleged the mixer facilitated more than $1 billion in money laundering transactions and laundered hundreds of millions of dollars for the sanctioned Lazarus Group; Storm was arrested the same day in Washington state."
+  },
+  {
+   "name": "HashFlare / Polybius Fraud and Laundering Indictment",
+   "date": "2022-11-21",
+   "category": "money_laundering",
+   "impact_usd": 575000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/archives/opa/pr/two-estonian-citizens-arrested-575-million-cryptocurrency-fraud-and-money-laundering-scheme"
+   ],
+   "chain": "bitcoin",
+   "attack_class": "other",
+   "jurisdiction": "us",
+   "description": "Estonian citizens Sergei Potapenko and Ivan Turogin were arrested in Tallinn on an 18-count indictment returned in the Western District of Washington over a $575 million cryptocurrency fraud and money laundering conspiracy. Victims paid more than $575 million for fraudulent HashFlare mining equipment rental contracts and for the never-existent Polybius Bank, and the defendants used shell companies to launder the proceeds into real estate and luxury cars."
+  },
+  {
+   "name": "Socket / Bungee Bridge Approval Drain",
+   "date": "2024-01-16",
+   "category": "bridge_exploit",
+   "impact_usd": 3300000,
+   "on_chain_addresses": [
+    "0x50df5a2217588772471b84adbbe4194a2ed39066"
+   ],
+   "source_urls": [
+    "https://rekt.news/socket-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "global",
+   "description": "Socket's Bungee bridge lost $3.3M to an attack that drained addresses which had previously granted approvals to the SocketGateway contract on Ethereum. The cause was missing validation of the swapExtraData parameter in a new route added to the bridging contract three days before the exploit, which let the attacker inject a transferFrom call. The team patched the vulnerability 14 minutes after the attack began."
+  },
+  {
+   "name": "Hedgey Finance Token Claim Exploit",
+   "date": "2024-04-19",
+   "category": "defi_exploit",
+   "impact_usd": 44700000,
+   "on_chain_addresses": [
+    "0xded2b1a426e1b7d415a40bcad44e98f47181dda2",
+    "0xc793113f1548b97e37c409f39244ee44241bf2b3",
+    "0xc7241e27ee4b8d32b59a10e848b48530047a8c5b",
+    "0xbb52f1723ddf2c84ba2668f4e04712f572cbf780"
+   ],
+   "source_urls": [
+    "https://rekt.news/hedgey-finance-rekt"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "Hedgey Finance, a token vesting and lockup platform, was exploited for approximately $44.7 million across Ethereum and Arbitrum via its Token Claim contract. The attacker used a flash loan and an unvalidated user-supplied parameter to obtain an approval and then transferred USDC to itself in a second transaction. Hedgey urged users with active claims to cancel them."
+  },
+  {
+   "name": "Incognito Market Owner Arrest",
+   "date": "2024-05-18",
+   "category": "darknet_market_takedown",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/usao-sdny/pr/incognito-market-owner-arrested-operating-one-largest-illegal-narcotics-marketplaces"
+   ],
+   "chain": "other",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "us",
+   "description": "Rui-Siang Lin, alias Pharoah, was arrested at John F. Kennedy Airport on 18 May 2024 for operating and owning Incognito Market, a dark web narcotics marketplace. DOJ states the market sold more than $100 million of illegal narcotics. Incognito Market operated its own internal bank in which users deposited cryptocurrency, and the market collected a 5% fee on completed transactions."
+  },
+  {
+   "name": "Ronin Bridge Second Exploit",
+   "date": "2024-08-06",
+   "category": "bridge_exploit",
+   "impact_usd": 12000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://rekt.news/roninnetwork-rektII"
+   ],
+   "chain": "ethereum",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "On 6 August 2024 the Ronin Network bridge was exploited for roughly $12 million after the team upgraded the bridge manager and called initializeV4 without calling initializeV3, leaving the total operator weight at zero and effectively disabling the minimum vote weight check. An MEV bot found the flaw and front-ran manual exploit attempts, withdrawing just under 4,000 ETH and 2 million USDC, the maximum single-transaction withdrawal limit. The daily withdrawal limit prevented a further $72 million from being taken."
+  },
+  {
+   "name": "M2 Exchange Multi-Chain Breach",
+   "date": "2024-10-30",
+   "category": "exchange_breach",
+   "impact_usd": 13700000,
+   "on_chain_addresses": [
+    "0x968b6984cba14444f23ee51be90652408155e142",
+    "bc1qu4kh7wa38xpkrp8frgxl4sak88wx0jug8n3vfj",
+    "EKko14NvgqdvNttUb8JjXkVGuUs6BTikjfN3hqW4LQoL"
+   ],
+   "source_urls": [
+    "https://rekt.news/m2-exchange-rekt"
+   ],
+   "chain": "other",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "global",
+   "description": "The Abu Dhabi-based M2 Exchange lost $13.7 million in a multi-chain breach beginning the night of 30 October 2024, and reported the incident itself after claiming to have recovered the funds. Hacken identified the cause as an access control breach. About $10.1 million in assets was drained on Ethereum, 41 BTC on Bitcoin, and further funds via Solana."
+  },
+  {
+   "name": "TGR Group Digital-Asset Sanctions-Evasion Designation",
+   "date": "2024-12-04",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/jy2735",
+    "https://ofac.treasury.gov/recent-actions/20241204"
+   ],
+   "chain": "other",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "ofac",
+   "description": "On 4 December 2024 OFAC sanctioned five individuals and four entities associated with the TGR Group, a network that facilitated sanctions circumvention for Russian elites using digital assets, in particular US dollar-backed stablecoins. The action was carried out with the UK National Crime Agency, the UAE government, the DEA and FinCEN. Designees include George Rossi, Elena Chirkinyan, Khadzhi Murat Dalgatovich Magomedov, TGR Partners, TGR DWC-LLC and TGR Corporate Concierge Ltd. The two digital currency addresses published with this action are carried by the corresponding SDN entity rows."
+  },
+  {
+   "name": "Tornado Cash SDN Delisting",
+   "date": "2025-03-21",
+   "category": "legal_action",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://ofac.treasury.gov/recent-actions/20250321"
+   ],
+   "chain": "ethereum",
+   "attack_class": "mixer_launderer",
+   "jurisdiction": "ofac",
+   "description": "On 21 March 2025 OFAC removed TORNADO CASH from the Specially Designated Nationals List, together with the website tornado.cash and the 90 Ethereum digital currency addresses listed under that entry. The addresses are deliberately not carried in this row: the address field has no listed-versus-delisted polarity, and a screening consumer would read them as sanctioned, which they are not. The same recent action carried a North Korea designation update, including an update to the listing of Roman Semenov, who remains designated."
+  },
+  {
+   "name": "Nemesis Market Founder Indictment",
+   "date": "2025-04-17",
+   "category": "darknet_market_takedown",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/opa/pr/iranian-national-indicted-operating-online-marketplace-offering-fentanyl-and-money"
+   ],
+   "chain": "other",
+   "attack_class": "mixer_launderer",
+   "jurisdiction": "us",
+   "description": "A federal grand jury charged Behrouz Parsarad, an Iranian national, as founder and operator of Nemesis Market, a dark web marketplace for illegal drugs and criminal cyber-services including stolen financial information, fraudulent identification documents, counterfeit currencies and malware. Nemesis Market launched in March 2021, had over 150,000 users and more than 1,100 vendor accounts at its peak, and processed more than 400,000 orders between 2021 and 2024. Servers and other infrastructure were seized in cooperation with German and Lithuanian partners."
+  },
+  {
+   "name": "Operation RapTor Darknet Enforcement",
+   "date": "2025-05-22",
+   "category": "law_enforcement",
+   "impact_usd": 200000000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/opa/pr/law-enforcement-seize-record-amounts-illegal-drugs-firearms-and-drug-trafficking-proceeds"
+   ],
+   "chain": "other",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "us",
+   "description": "DOJ's JCODE team and international partners announced the results of Operation RapTor, including the arrest of 270 dark web vendors, buyers and administrators across ten countries. The operation produced more than $200 million in seized currency and digital assets combined, over two metric tons of drugs and over 180 firearms. The figure is a combined fiat and digital-asset seizure total stated as a floor, not a single-incident loss."
+  },
+  {
+   "name": "BidenCash Marketplace Domain and Crypto Seizure",
+   "date": "2025-06-04",
+   "category": "darknet_market_takedown",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/usao-edva/pr/us-government-seizes-approximately-145-criminal-marketplace-domains"
+   ],
+   "chain": "other",
+   "attack_class": "regulatory_arbitrageur",
+   "jurisdiction": "us",
+   "description": "The U.S. Attorney's Office for the Eastern District of Virginia announced the seizure of approximately 145 darknet and traditional internet domains and of cryptocurrency funds associated with the BidenCash marketplace, which sold stolen credit cards and personal information. BidenCash began operating in March 2022, grew to over 117,000 customers, facilitated trafficking of over 15 million payment card numbers, and generated over $17 million in revenue over its lifetime."
+  },
+  {
+   "name": "Alex Protocol Self-Listing Verification Exploit",
+   "date": "2025-06-06",
+   "category": "defi_exploit",
+   "impact_usd": 16180000,
+   "on_chain_addresses": [
+    "SP2VCNXGRZCBTP8E9MQ6DJPFVXRBPWBN63FE06A1M"
+   ],
+   "source_urls": [
+    "https://rekt.news/alexlab-rekt2"
+   ],
+   "chain": "other",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "AlexLab, a finance layer built on Bitcoin via Stacks, was drained of over $16.18 million on 6 June 2025 when an attacker abused its self-listing verification logic, using fake tokens to siphon liquidity from its permissionless token listing feature. This was its second major loss after a $4.3 million compromised-private-key incident just over a year earlier."
+  },
+  {
+   "name": "DOJ $225.3M Crypto-Confidence-Scam Forfeiture",
+   "date": "2025-06-18",
+   "category": "money_laundering",
+   "impact_usd": 225300000,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://www.justice.gov/usao-dc/pr/largest-ever-seizure-funds-related-crypto-confidence-scams"
+   ],
+   "chain": "other",
+   "attack_class": "mixer_launderer",
+   "jurisdiction": "us",
+   "description": "The U.S. Attorney's Office for the District of Columbia filed a civil forfeiture complaint against more than $225.3 million in cryptocurrency tied to cryptocurrency investment fraud. The complaint alleges the addresses holding the funds were part of a blockchain-based money laundering network that executed hundreds of thousands of transactions to conceal the source of proceeds. The figure is the amount named in the forfeiture complaint, not a single victim's loss."
+  },
+  {
+   "name": "BigONE Supply-Chain Breach",
+   "date": "2025-07-15",
+   "category": "exchange_breach",
+   "impact_usd": 27000000,
+   "on_chain_addresses": [
+    "bc1qwxm53zya6cuflxhcxy84t4c4wrmgrwqzd07jxm",
+    "0x9bf7a4ddca405929dba1fbb136f764f5892a8a7a",
+    "TKKGH8bwmEEvyp3QkzDCbK61EwCHXdo17c",
+    "HSr1FNv266zCnVtUdZhfYrhgWx1a4LNEpMPDymQzPg4R"
+   ],
+   "source_urls": [
+    "https://rekt.news/bigone-rekt"
+   ],
+   "chain": "other",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "global",
+   "description": "BigONE lost $27 million on 15 July 2025 across five blockchains. SlowMist identified the vector as a supply chain attack that compromised BigONE's production network and allowed attackers to modify the operational logic of account and risk control servers; no private keys were leaked. BigONE promised full compensation from internal reserves."
+  },
+  {
+   "name": "CoinDCX Server Breach",
+   "date": "2025-07-18",
+   "category": "exchange_breach",
+   "impact_usd": 44300000,
+   "on_chain_addresses": [
+    "6peRRbTz28xofaJPJzEkxnpcpR5xhYsQcmJHQFdP22n",
+    "3btch8cSVp3Uh2SiY9DeiRNYUBmFiBNHZQzDyecJs7Gu",
+    "0xef0c5b9e0e9643937d75c229648158584a8cd8d2"
+   ],
+   "source_urls": [
+    "https://rekt.news/coindcx-rekt"
+   ],
+   "chain": "other",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "global",
+   "description": "About $44.3 million was drained from CoinDCX, India's second-largest crypto exchange, beginning 18 July 2025, with $28.3 million in SOL and $15.78 million in ETH taken; the exchange disclosed the incident only after ZachXBT published evidence roughly 17 hours later. The attacker prepared for three days, routing 1 ETH out of Tornado Cash on 16 July and bridging funds via FixedFloat, Polygon and deBridge to Solana."
+  },
+  {
+   "name": "BTCTurk Second Hot-Wallet Compromise",
+   "date": "2025-08-14",
+   "category": "exchange_breach",
+   "impact_usd": 51700000,
+   "on_chain_addresses": [
+    "0x7d91d1ebeba91257733a523409125aedac5d8b6e",
+    "0xb4b537626e21df5386cf167d1e654b38785056cc",
+    "0xa041feb3a8297c5689fee180083164a061a17fd6",
+    "0xddfa0884f32d0d210597a996060fbdb5b068b0ea",
+    "0x95ab53305bc71d0e6e2d46f2e62690599cbc87fc",
+    "0x0fe41fe8786329fb6bd8f2baa73aa55e770f0951",
+    "bc1q3xgyvmfk6mw6zvhjklsw7v8wl2dk0xtm35ulut"
+   ],
+   "source_urls": [
+    "https://rekt.news/btcturk-rekt"
+   ],
+   "chain": "other",
+   "attack_class": "cex_offramp_seeker",
+   "jurisdiction": "global",
+   "description": "Turkish exchange BTCTurk lost $51.7 million from its hot wallets after a private key leak, across Ethereum, Avalanche, Arbitrum, Base, Optimism, Mantle and Polygon plus Bitcoin. Cyvers detected the activity on 14 August 2025 and BTCTurk suspended deposits and withdrawals within an hour of detection. This was the exchange's second major breach in 14 months."
+  },
+  {
+   "name": "SwissBorg / Kiln Partner API Compromise",
+   "date": "2025-09-08",
+   "category": "exchange_breach",
+   "impact_usd": 41500000,
+   "on_chain_addresses": [
+    "TYFWG3hvvxWMs2KXEk8cDuJCsXEyKs65eeqpD9P4mK1",
+    "2dmoNLgfP1UjqM9ZxtTqWY1YJMHJdXnUkwTrcLhL7Xoq",
+    "6bnSQH4UtGKgo4hUXRj8MeMz2bqPP6hxSaRrBjL96QaT",
+    "91XrHcYL9eAFB3G7w53X4mXV4zaaZypVe3MrPCyU43dR"
+   ],
+   "source_urls": [
+    "https://rekt.news/swissborg-rekt"
+   ],
+   "chain": "solana",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "global",
+   "description": "On 8 September 2025, 192,600 SOL worth about $41.5 million was stolen from SwissBorg's SOL Earn program after its staking partner Kiln's API was compromised. Eight days earlier an apparently routine unstaking transaction had secretly included eight authorization instructions transferring withdrawal authority from SwissBorg's controllers to the attacker across multiple stake accounts."
+  },
+  {
+   "name": "Shibarium Bridge Validator Takeover",
+   "date": "2025-09-12",
+   "category": "bridge_exploit",
+   "impact_usd": 3000000,
+   "on_chain_addresses": [
+    "0x999e025a2a0558c07dbf7f021b2c9852b367e80a"
+   ],
+   "source_urls": [
+    "https://rekt.news/shibarium-rekt"
+   ],
+   "chain": "other",
+   "attack_class": "validator_compromiser",
+   "jurisdiction": "global",
+   "description": "On 12 September 2025 an attacker seized control of 10 of Shibarium's 12 validator keys using flash-loaned BONE and drained roughly $3 million in a two-transaction operation. The take included 72.6 billion SHIB, 216.39 WETH and 248.9 billion KNINE. No smart contract bug was involved; control of the validator set was sufficient."
+  },
+  {
+   "name": "Balancer V2 Rate-Manipulation Exploit",
+   "date": "2025-11-03",
+   "category": "defi_exploit",
+   "impact_usd": 128000000,
+   "on_chain_addresses": [
+    "0x506d1f9efe24f0d47853adca907eb8d89ae03207",
+    "0xaa760d53541d8390074c61defeaba314675b8e3f",
+    "0x766a892f8ba102556c8537d02fca0ff4cacfc492"
+   ],
+   "source_urls": [
+    "https://rekt.news/balancer-rekt2"
+   ],
+   "chain": "other",
+   "attack_class": "other",
+   "jurisdiction": "global",
+   "description": "On 3 November 2025 an attacker drained over $128 million from Balancer's Composable Stable Pools in just over an hour across several blockchains. The root cause was a rounding-direction flaw in Balancer's scaling function, exploited through rate manipulation and executed in two stages: a precision-loss loop that parked value in the Vault's internal balance ledger, then an internal-withdraw call to extract it. Ethereum pools alone lost 24,733 ETH."
+  },
+  {
+   "name": "DPRK Banker and Institution Designations",
+   "date": "2025-11-04",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/sb0302",
+    "https://ofac.treasury.gov/recent-actions/20251104"
+   ],
+   "chain": "other",
+   "attack_class": "mixer_launderer",
+   "jurisdiction": "ofac",
+   "description": "On 4 November 2025 OFAC sanctioned eight individuals and two entities for laundering funds derived from DPRK illicit schemes including cybercrime and IT worker fraud. The newly designated entities are Ryujong Credit Bank, a North Korea-based financial institution that assisted sanctions avoidance activities between China and North Korea, and Korea Mangyongdae Computer Technology Corporation, which operates IT worker delegations from Shenyang and Dandong. The digital currency addresses in that day's action belong to a pre-existing listing updated on the same date, not to these designees."
+  },
+  {
+   "name": "Media Land Bulletproof-Hosting Trilateral Sanctions",
+   "date": "2025-11-19",
+   "category": "sanctions_designation",
+   "impact_usd": null,
+   "on_chain_addresses": [],
+   "source_urls": [
+    "https://home.treasury.gov/news/press-releases/sb0319",
+    "https://ofac.treasury.gov/recent-actions/20251119"
+   ],
+   "chain": "other",
+   "attack_class": "infrastructure_compromiser",
+   "jurisdiction": "global",
+   "description": "On 19 November 2025 OFAC, Australia's Department of Foreign Affairs and Trade and the UK's Foreign Commonwealth and Development Office announced coordinated sanctions on Media Land, a Russia-based bulletproof hosting provider supporting ransomware operations, together with three of its leadership and three sister companies, in coordination with the FBI. OFAC and the UK also designated Hypercore Ltd., a front company of the previously designated Aeza Group. The single digital currency address published with this action is carried by the corresponding SDN entity row."
+  }
+ ]
+}
