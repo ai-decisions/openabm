@@ -36,7 +36,12 @@ from pathlib import Path
 
 import structlog
 
-from openabm.ofac_sdn import extract_crypto_addresses, fetch_sdn_csv
+from openabm.ofac_sdn import (
+    SdnExtractionShortfall,
+    extract_crypto_addresses,
+    fetch_sdn_comments_csv,
+    fetch_sdn_csv,
+)
 
 logger = structlog.get_logger(__name__)
 
@@ -195,7 +200,24 @@ def load_labels_with_ofac(
 
     try:
         csv_path = fetch_sdn_csv(cache_path=sdn_cache_path)
-        sdn = extract_crypto_addresses(csv_path)
+        # SDN.CSV truncates long remarks mid-address; the comments export
+        # carries the tails. Without the join, truncated designations are
+        # lost and the extraction gate refuses to serve a partial set.
+        comments_path = fetch_sdn_comments_csv(
+            cache_path=(
+                sdn_cache_path.with_name(sdn_cache_path.stem + "_comments.csv")
+                if sdn_cache_path is not None
+                else None
+            )
+        )
+        sdn = extract_crypto_addresses(csv_path, comments_path)
+    except SdnExtractionShortfall as exc:
+        # Extraction REFUSED to serve a partial designation set. The fallback
+        # is the same conservative cache-only result as for a network error,
+        # but the cause must not be filed under "offline": this is data loss
+        # in the sanctions source, logged as an error naming the tokens.
+        logger.error("ofac_extraction_refused_partial_set", error=str(exc))
+        return base
     except Exception as exc:  # noqa: BLE001 — degradation acceptable
         logger.warning("ofac_fetch_failed_falling_back_to_cache", error=str(exc))
         return base

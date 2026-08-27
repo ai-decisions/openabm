@@ -11,9 +11,6 @@ dist/
 *.npz
 *.npy
 *.parquet
-out/
-runs/
-models/
 # The shipped registry lives inside the package (src/openabm/data/), which the
 # rule below does not touch: a pattern containing a slash is anchored to this
 # file's directory. A repo-root data/ only ever holds local scraper artefacts,

@@ -14,8 +14,11 @@ AI DECISIONS platform (aidecisions.ai) go to the same address.
 
 - The world-state tools query a warehouse **you configure** (Athena/S3
   via `OPENABM_ATHENA_*` / `OPENABM_CACHE_BUCKET`). The only outbound
-  network call this code makes on its own is a fetch of the **public**
-  OFAC SDN list over HTTPS. No telemetry, no callbacks.
+  network calls this code makes on its own are fetches of the **public**
+  OFAC exports over HTTPS — the SDN list plus its remark-overflow
+  companion file (SDN_COMMENTS), same host; the second exists because the
+  SDN export truncates long remarks mid-address. No telemetry, no
+  callbacks.
 - No credentials ship with the repo. AWS access uses your default boto3
   credential chain; the optional label file path is read from an
   environment variable, never from files in this repo.

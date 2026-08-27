@@ -169,6 +169,10 @@ class TestLoadLabelsWithOfac:
         )
         with (
             patch("openabm.labels.fetch_sdn_csv", return_value=Path("/fake/sdn.csv")),
+            patch(
+                "openabm.labels.fetch_sdn_comments_csv",
+                return_value=Path("/fake/sdn_comments.csv"),
+            ),
             patch("openabm.labels.extract_crypto_addresses", return_value=fake_sdn),
         ):
             idx = load_labels_with_ofac("ethereum", labels_path=fake_labels_file)
@@ -189,6 +193,10 @@ class TestLoadLabelsWithOfac:
         )
         with (
             patch("openabm.labels.fetch_sdn_csv", return_value=Path("/fake/sdn.csv")),
+            patch(
+                "openabm.labels.fetch_sdn_comments_csv",
+                return_value=Path("/fake/sdn_comments.csv"),
+            ),
             patch("openabm.labels.extract_crypto_addresses", return_value=fake_sdn),
         ):
             idx = load_labels_with_ofac("tron", labels_path=fake_labels_file)
@@ -202,3 +210,32 @@ class TestLoadLabelsWithOfac:
         # Cache-only result: 0xbbb is still sanctioned, no OFAC addresses added.
         assert "0xbbb" in idx.sanctioned_addresses
         assert len(idx.sanctioned_addresses) == 1
+
+    def test_extraction_shortfall_degrades_but_is_not_filed_as_offline(
+        self, fake_labels_file: Path
+    ) -> None:
+        """The reconciliation gate's refusal (lost designations) must reach
+        the caller's log as its OWN event, not be swallowed by the generic
+        offline fallback — a partial sanctions source is data loss, not a
+        network blip. The served result stays conservative (cache-only)."""
+        from openabm.ofac_sdn import SdnExtractionShortfall
+
+        load_labels.cache_clear()
+        with (
+            patch("openabm.labels.fetch_sdn_csv", return_value=Path("/fake/sdn.csv")),
+            patch(
+                "openabm.labels.fetch_sdn_comments_csv",
+                return_value=Path("/fake/sdn_comments.csv"),
+            ),
+            patch(
+                "openabm.labels.extract_crypto_addresses",
+                side_effect=SdnExtractionShortfall("lost XBT 1TruncFrag"),
+            ),
+            patch("openabm.labels.logger") as log,
+        ):
+            idx = load_labels_with_ofac("ethereum", labels_path=fake_labels_file)
+        assert "0xbbb" in idx.sanctioned_addresses
+        assert len(idx.sanctioned_addresses) == 1
+        log.error.assert_called_once()
+        assert log.error.call_args[0][0] == "ofac_extraction_refused_partial_set"
+        log.warning.assert_not_called()
